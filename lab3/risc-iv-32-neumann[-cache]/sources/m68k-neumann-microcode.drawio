@@ -1,0 +1,1280 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="m68k — один лист A2" id="ol1ffwItbTeHfihW-Rvp">
+    <mxGraphModel dx="2352" dy="2000" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2336" pageHeight="1654" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="WOf8Nnxk2o44vjPwtIvC-280" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fillColor=none;strokeColor=none;fontFamily=Arial;fontSize=30;fontColor=#172e43;spacing=2;fontStyle=1;" value="m68k · Neumann · microcode" vertex="1">
+          <mxGeometry height="38" width="1450" x="45" y="18" as="geometry" />
+        </mxCell>
+        <mxCell id="WOf8Nnxk2o44vjPwtIvC-281" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fillColor=none;strokeColor=none;fontFamily=Arial;fontSize=17;fontColor=#172e43;spacing=2;" value="Одна общая RAM · 16 × 32 RF · один ALU · горизонтальное микропрограммное управление" vertex="1">
+          <mxGeometry height="30" width="1540" x="45" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="WOf8Nnxk2o44vjPwtIvC-282" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;align=right;verticalAlign=middle;fillColor=none;strokeColor=none;fontFamily=Arial;fontSize=19;fontColor=#172e43;spacing=2;fontStyle=1;" value="ОДИН ЛИСТ · A2" vertex="1">
+          <mxGeometry height="38" width="360" x="1830" y="25" as="geometry" />
+        </mxCell>
+        <mxCell id="WOf8Nnxk2o44vjPwtIvC-283" parent="1" style="shape=rect;rounded=0;whiteSpace=wrap;html=0;fillColor=#f6f8fa;strokeColor=#3e5364;strokeWidth=1.5;fontFamily=Arial;fontSize=18;fontColor=#172e43;align=center;verticalAlign=middle;spacing=5;" value="RF · 16 × 32&#xa;D0…D7, A0…A7&#xa;2 чтения / 1 запись" vertex="1">
+          <mxGeometry height="150" width="400" x="650" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="WOf8Nnxk2o44vjPwtIvC-284" parent="1" style="shape=rect;rounded=0;whiteSpace=wrap;html=0;fillColor=#f6f8fa;strokeColor=#3e5364;strokeWidth=1.5;fontFamily=Arial;fontSize=18;fontColor=#172e43;align=center;verticalAlign=middle;spacing=5;" value="INC&#xa;PC + K" vertex="1">
+          <mxGeometry height="60" width="150" x="120" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="WOf8Nnxk2o44vjPwtIvC-285" parent="1" style="shape=trapezoid;rounded=0;whiteSpace=wrap;html=0;fillColor=#f6f8fa;strokeColor=#3e5364;strokeWidth=1.5;fontFamily=Arial;fontSize=16;fontColor=#172e43;align=center;verticalAlign=middle;spacing=5;" value="MUX_PC&#xa;0: INC  1: BUS" vertex="1">
+          <mxGeometry height="70" width="150" x="120" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="WOf8Nnxk2o44vjPwtIvC-286" parent="1" style="shape=rect;rounded=0;whiteSpace=wrap;html=0;fillColor=#f6f8fa;strokeColor=#3e5364;strokeWidth=1.5;fontFamily=Arial;fontSize=18;fontColor=#172e43;align=center;verticalAlign=middle;spacing=5;" value="PC · 32" vertex="1">
+          <mxGeometry height="70" width="150" x="120" y="430" as="geometry" />
+        </mxCell>
+        <mxCell id="WOf8Nnxk2o44vjPwtIvC-287" parent="1" style="shape=rect;rounded=0;whiteSpace=wrap;html=0;fillColor=#f6f8fa;strokeColor=#3e5364;strokeWidth=1.5;fontFamily=Arial;fontSize=17;fontColor=#172e43;align=center;verticalAlign=middle;spacing=5;" value="TMP · 4 × 32&#xa;T0…T3" vertex="1">
+          <mxGeometry height="70" width="160" x="360" y="500" as="geometry" />
+        </mxCell>
+        <mxCell id="WOf8Nnxk2o44vjPwtIvC-288" parent="1" style="shape=rect;rounded=0;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#3e5364;strokeWidth=1.5;fontFamily=Arial;fontSize=19;fontColor=#172e43;align=center;verticalAlign=middle;spacing=5;" value="0" vertex="1">
+          <mxGeometry height="45" width="80" x="770" y="415" as="geometry" />
+        </mxCell>
+        <mxCell id="WOf8Nnxk2o44vjPwtIvC-289" parent="1" style="shape=trapezoid;rounded=0;whiteSpace=wrap;html=0;fillColor=#f6f8fa;strokeColor=#3e5364;strokeWidth=1.5;fontFamily=Arial;fontSize=16;fontColor=#172e43;align=center;verticalAlign=middle;spacing=5;" value="MUX_L&#xa;0: RF.A  1: PC&#xa;2: TMP   3: 0" vertex="1">
+          <mxGeometry height="100" width="220" x="590" y="530" as="geometry" />
+        </mxCell>
+        <mxCell id="WOf8Nnxk2o44vjPwtIvC-290" parent="1" style="shape=trapezoid;rounded=0;whiteSpace=wrap;html=0;fillColor=#f6f8fa;strokeColor=#3e5364;strokeWidth=1.5;fontFamily=Arial;fontSize=16;fontColor=#172e43;align=center;verticalAlign=middle;spacing=5;" value="MUX_R&#xa;0: RF.B  1: MDR&#xa;2: EXT   3: K" vertex="1">
+          <mxGeometry height="100" width="220" x="950" y="530" as="geometry" />
+        </mxCell>
+        <mxCell id="WOf8Nnxk2o44vjPwtIvC-291" parent="1" style="shape=rect;rounded=0;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#3e5364;strokeWidth=1.5;fontFamily=Arial;fontSize=16;fontColor=#172e43;align=center;verticalAlign=middle;spacing=5;" value="K = 1/2/4" vertex="1">
+          <mxGeometry height="50" width="110" x="1190" y="360" as="geometry" />
+        </mxCell>
+        <mxCell id="WOf8Nnxk2o44vjPwtIvC-292" parent="1" style="shape=rect;rounded=0;whiteSpace=wrap;html=0;fillColor=#f6f8fa;strokeColor=#3e5364;strokeWidth=1.5;fontFamily=Arial;fontSize=18;fontColor=#172e43;align=center;verticalAlign=middle;spacing=5;" value="EXT&#xa;банк полей" vertex="1">
+          <mxGeometry height="80" width="150" x="1360" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="WOf8Nnxk2o44vjPwtIvC-293" parent="1" style="shape=rect;rounded=0;whiteSpace=wrap;html=0;fillColor=#f6f8fa;strokeColor=#3e5364;strokeWidth=1.5;fontFamily=Arial;fontSize=18;fontColor=#172e43;align=center;verticalAlign=middle;spacing=5;" value="MDR · 32" vertex="1">
+          <mxGeometry height="70" width="150" x="1360" y="410" as="geometry" />
+        </mxCell>
+        <mxCell id="WOf8Nnxk2o44vjPwtIvC-294" parent="1" style="shape=trapezoid;rounded=0;whiteSpace=wrap;html=0;fillColor=#f6f8fa;strokeColor=#3e5364;strokeWidth=1.5;fontFamily=Arial;fontSize=16;fontColor=#172e43;align=center;verticalAlign=middle;spacing=5;" value="MUX_MDR&#xa;0: BUS&#xa;1: MEM.rd" vertex="1">
+          <mxGeometry height="90" width="150" x="1360" y="530" as="geometry" />
+        </mxCell>
+        <mxCell id="WOf8Nnxk2o44vjPwtIvC-295" parent="1" style="shape=rect;rounded=0;whiteSpace=wrap;html=0;fillColor=#f6f8fa;strokeColor=#3e5364;strokeWidth=1.5;fontFamily=Arial;fontSize=24;fontColor=#172e43;align=center;verticalAlign=middle;spacing=5;" value="ALU · L op R&#xa;8 / 32 бита" vertex="1">
+          <mxGeometry height="110" width="380" x="700" y="760" as="geometry" />
+        </mxCell>
+        <mxCell id="WOf8Nnxk2o44vjPwtIvC-296" parent="1" style="shape=rect;rounded=0;whiteSpace=wrap;html=0;fillColor=#f6f8fa;strokeColor=#3e5364;strokeWidth=1.5;fontFamily=Arial;fontSize=18;fontColor=#172e43;align=center;verticalAlign=middle;spacing=5;" value="FLAGS&#xa;NZVC · 4" vertex="1">
+          <mxGeometry height="80" width="150" x="1180" y="790" as="geometry" />
+        </mxCell>
+        <mxCell id="WOf8Nnxk2o44vjPwtIvC-297" parent="1" style="shape=rect;rounded=0;whiteSpace=wrap;html=0;fillColor=#f6f8fa;strokeColor=#3e5364;strokeWidth=1.5;fontFamily=Arial;fontSize=17;fontColor=#172e43;align=center;verticalAlign=middle;spacing=5;" value="SIZE&#xa;.b: zero-extend / .l: 32" vertex="1">
+          <mxGeometry height="60" width="340" x="720" y="940" as="geometry" />
+        </mxCell>
+        <mxCell id="WOf8Nnxk2o44vjPwtIvC-298" parent="1" style="shape=rect;rounded=0;whiteSpace=wrap;html=0;fillColor=#f6f8fa;strokeColor=#3e5364;strokeWidth=1.5;fontFamily=Arial;fontSize=18;fontColor=#172e43;align=center;verticalAlign=middle;spacing=5;" value="IR · 16&#xa;заголовок" vertex="1">
+          <mxGeometry height="70" width="160" x="1350" y="700" as="geometry" />
+        </mxCell>
+        <mxCell id="WOf8Nnxk2o44vjPwtIvC-299" parent="1" style="shape=trapezoid;rounded=0;whiteSpace=wrap;html=0;fillColor=#f6f8fa;strokeColor=#3e5364;strokeWidth=1.5;fontFamily=Arial;fontSize=16;fontColor=#172e43;align=center;verticalAlign=middle;spacing=5;" value="MUX_ADDR&#xa;0: PC  1: BUS" vertex="1">
+          <mxGeometry height="70" width="160" x="500" y="1100" as="geometry" />
+        </mxCell>
+        <mxCell id="WOf8Nnxk2o44vjPwtIvC-300" parent="1" style="shape=rect;rounded=0;whiteSpace=wrap;html=0;fillColor=#f6f8fa;strokeColor=#3e5364;strokeWidth=1.5;fontFamily=Arial;fontSize=18;fontColor=#172e43;align=center;verticalAlign=middle;spacing=5;" value="MAR · 32&#xa;адрес" vertex="1">
+          <mxGeometry height="70" width="160" x="500" y="1230" as="geometry" />
+        </mxCell>
+        <mxCell id="WOf8Nnxk2o44vjPwtIvC-301" parent="1" style="shape=rect;rounded=0;whiteSpace=wrap;html=0;fillColor=#f6f8fa;strokeColor=#3e5364;strokeWidth=1.5;fontFamily=Arial;fontSize=23;fontColor=#172e43;align=center;verticalAlign=middle;spacing=5;" value="RAM&#xa;КОМАНДЫ И ДАННЫЕ&#xa;единая байтовая память" vertex="1">
+          <mxGeometry height="230" width="340" x="1050" y="1200" as="geometry" />
+        </mxCell>
+        <mxCell id="WOf8Nnxk2o44vjPwtIvC-302" parent="1" style="shape=rect;rounded=0;whiteSpace=wrap;html=0;fillColor=#f6f8fa;strokeColor=#3e5364;strokeWidth=1.5;fontFamily=Arial;fontSize=17;fontColor=#172e43;align=center;verticalAlign=middle;spacing=5;" value="Address decoder&#xa;RAM / IN / OUT&#xa;rd, wr → enables" vertex="1">
+          <mxGeometry height="110" width="230" x="780" y="1360" as="geometry" />
+        </mxCell>
+        <mxCell id="WOf8Nnxk2o44vjPwtIvC-303" parent="1" style="shape=trapezoid;rounded=0;whiteSpace=wrap;html=0;fillColor=#f6f8fa;strokeColor=#3e5364;strokeWidth=1.5;fontFamily=Arial;fontSize=16;fontColor=#172e43;align=center;verticalAlign=middle;spacing=5;" value="RD_MUX&#xa;0: RAM  1: IN" vertex="1">
+          <mxGeometry height="80" width="170" x="1360" y="1080" as="geometry" />
+        </mxCell>
+        <mxCell id="WOf8Nnxk2o44vjPwtIvC-304" parent="1" style="shape=rect;rounded=0;whiteSpace=wrap;html=0;fillColor=#f6f8fa;strokeColor=#3e5364;strokeWidth=1.5;fontFamily=Arial;fontSize=19;fontColor=#172e43;align=center;verticalAlign=middle;spacing=5;" value="IN&#xa;0x80" vertex="1">
+          <mxGeometry height="100" width="110" x="1420" y="1210" as="geometry" />
+        </mxCell>
+        <mxCell id="WOf8Nnxk2o44vjPwtIvC-305" parent="1" style="shape=rect;rounded=0;whiteSpace=wrap;html=0;fillColor=#f6f8fa;strokeColor=#3e5364;strokeWidth=1.5;fontFamily=Arial;fontSize=16;fontColor=#172e43;align=center;verticalAlign=middle;spacing=5;" value="OUT&#xa;0x84&#xa;size=S25" vertex="1">
+          <mxGeometry height="100" width="110" x="1420" y="1390" as="geometry" />
+        </mxCell>
+        <mxCell id="WOf8Nnxk2o44vjPwtIvC-306" parent="1" style="shape=rect;rounded=0;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=none;strokeWidth=1.5;fontFamily=Arial;fontSize=1;fontColor=#172e43;align=center;verticalAlign=middle;spacing=5;" value="" vertex="1">
+          <mxGeometry height="5" width="50" x="1450" y="1167" as="geometry" />
+        </mxCell>
+        <mxCell id="WOf8Nnxk2o44vjPwtIvC-307" parent="1" style="shape=rect;rounded=0;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=none;strokeWidth=1.5;fontFamily=Arial;fontSize=1;fontColor=#172e43;align=center;verticalAlign=middle;spacing=5;" value="" vertex="1">
+          <mxGeometry height="5" width="50" x="1450" y="1537" as="geometry" />
+        </mxCell>
+        <mxCell id="WOf8Nnxk2o44vjPwtIvC-308" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;align=right;verticalAlign=middle;fillColor=none;strokeColor=none;fontFamily=Arial;fontSize=14;fontColor=#172e43;spacing=2;" value="внешний ввод" vertex="1">
+          <mxGeometry height="24" width="180" x="1400" y="1138" as="geometry" />
+        </mxCell>
+        <mxCell id="WOf8Nnxk2o44vjPwtIvC-309" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;align=center;verticalAlign=middle;fillColor=none;strokeColor=none;fontFamily=Arial;fontSize=14;fontColor=#172e43;spacing=2;" value="внешний вывод" vertex="1">
+          <mxGeometry height="25" width="220" x="1375" y="1546" as="geometry" />
+        </mxCell>
+        <mxCell id="WOf8Nnxk2o44vjPwtIvC-310" parent="1" style="shape=ellipse;rounded=0;whiteSpace=wrap;html=0;fillColor=#172e43;strokeColor=#172e43;strokeWidth=1.5;fontFamily=Arial;fontSize=1;fontColor=#172e43;align=center;verticalAlign=middle;spacing=5;" value="" vertex="1">
+          <mxGeometry height="6" width="6" x="297" y="1047" as="geometry" />
+        </mxCell>
+        <mxCell id="WOf8Nnxk2o44vjPwtIvC-311" parent="1" style="shape=ellipse;rounded=0;whiteSpace=wrap;html=0;fillColor=#172e43;strokeColor=#172e43;strokeWidth=1.5;fontFamily=Arial;fontSize=1;fontColor=#172e43;align=center;verticalAlign=middle;spacing=5;" value="" vertex="1">
+          <mxGeometry height="6" width="6" x="437" y="1047" as="geometry" />
+        </mxCell>
+        <mxCell id="WOf8Nnxk2o44vjPwtIvC-312" parent="1" style="shape=ellipse;rounded=0;whiteSpace=wrap;html=0;fillColor=#172e43;strokeColor=#172e43;strokeWidth=1.5;fontFamily=Arial;fontSize=1;fontColor=#172e43;align=center;verticalAlign=middle;spacing=5;" value="" vertex="1">
+          <mxGeometry height="6" width="6" x="557" y="1047" as="geometry" />
+        </mxCell>
+        <mxCell id="WOf8Nnxk2o44vjPwtIvC-313" parent="1" style="shape=ellipse;rounded=0;whiteSpace=wrap;html=0;fillColor=#172e43;strokeColor=#172e43;strokeWidth=1.5;fontFamily=Arial;fontSize=1;fontColor=#172e43;align=center;verticalAlign=middle;spacing=5;" value="" vertex="1">
+          <mxGeometry height="6" width="6" x="617" y="1047" as="geometry" />
+        </mxCell>
+        <mxCell id="WOf8Nnxk2o44vjPwtIvC-314" parent="1" style="shape=ellipse;rounded=0;whiteSpace=wrap;html=0;fillColor=#172e43;strokeColor=#172e43;strokeWidth=1.5;fontFamily=Arial;fontSize=1;fontColor=#172e43;align=center;verticalAlign=middle;spacing=5;" value="" vertex="1">
+          <mxGeometry height="6" width="6" x="887" y="1047" as="geometry" />
+        </mxCell>
+        <mxCell id="WOf8Nnxk2o44vjPwtIvC-315" parent="1" style="shape=ellipse;rounded=0;whiteSpace=wrap;html=0;fillColor=#172e43;strokeColor=#172e43;strokeWidth=1.5;fontFamily=Arial;fontSize=1;fontColor=#172e43;align=center;verticalAlign=middle;spacing=5;" value="" vertex="1">
+          <mxGeometry height="6" width="6" x="1547" y="1047" as="geometry" />
+        </mxCell>
+        <UserObject label="" tooltip="" line_ids="" id="WOf8Nnxk2o44vjPwtIvC-316">
+          <mxCell edge="1" parent="1" source="WOf8Nnxk2o44vjPwtIvC-310" style="edgeStyle=none;noEdgeStyle=1;rounded=0;orthogonal=1;jettySize=auto;html=0;strokeColor=#172e43;strokeWidth=1.8;endArrow=none;endFill=1;endSize=7;startArrow=none;exitX=0.5;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0.5;entryDx=0;entryDy=0;jumpStyle=arc;jumpSize=6;" target="WOf8Nnxk2o44vjPwtIvC-311">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="" tooltip="" line_ids="" id="WOf8Nnxk2o44vjPwtIvC-317">
+          <mxCell edge="1" parent="1" source="WOf8Nnxk2o44vjPwtIvC-311" style="edgeStyle=none;noEdgeStyle=1;rounded=0;orthogonal=1;jettySize=auto;html=0;strokeColor=#172e43;strokeWidth=1.8;endArrow=none;endFill=1;endSize=7;startArrow=none;exitX=0.5;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0.5;entryDx=0;entryDy=0;jumpStyle=arc;jumpSize=6;" target="WOf8Nnxk2o44vjPwtIvC-312">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="" tooltip="" line_ids="" id="WOf8Nnxk2o44vjPwtIvC-318">
+          <mxCell edge="1" parent="1" source="WOf8Nnxk2o44vjPwtIvC-312" style="edgeStyle=none;noEdgeStyle=1;rounded=0;orthogonal=1;jettySize=auto;html=0;strokeColor=#172e43;strokeWidth=1.8;endArrow=none;endFill=1;endSize=7;startArrow=none;exitX=0.5;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0.5;entryDx=0;entryDy=0;jumpStyle=arc;jumpSize=6;" target="WOf8Nnxk2o44vjPwtIvC-313">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="" tooltip="" line_ids="" id="WOf8Nnxk2o44vjPwtIvC-319">
+          <mxCell edge="1" parent="1" source="WOf8Nnxk2o44vjPwtIvC-313" style="edgeStyle=none;noEdgeStyle=1;rounded=0;orthogonal=1;jettySize=auto;html=0;strokeColor=#172e43;strokeWidth=1.8;endArrow=none;endFill=1;endSize=7;startArrow=none;exitX=0.5;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0.5;entryDx=0;entryDy=0;jumpStyle=arc;jumpSize=6;" target="WOf8Nnxk2o44vjPwtIvC-314">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="" tooltip="" line_ids="" id="WOf8Nnxk2o44vjPwtIvC-320">
+          <mxCell edge="1" parent="1" source="WOf8Nnxk2o44vjPwtIvC-314" style="edgeStyle=none;noEdgeStyle=1;rounded=0;orthogonal=1;jettySize=auto;html=0;strokeColor=#172e43;strokeWidth=1.8;endArrow=none;endFill=1;endSize=7;startArrow=none;exitX=0.5;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0.5;entryDx=0;entryDy=0;jumpStyle=arc;jumpSize=6;" target="WOf8Nnxk2o44vjPwtIvC-315">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="WOf8Nnxk2o44vjPwtIvC-321" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fillColor=none;strokeColor=none;fontFamily=Arial;fontSize=15;fontColor=#172e43;spacing=2;fontStyle=1;" value="BUS [31:0] · единственный источник — SIZE" vertex="1">
+          <mxGeometry height="25" width="430" x="690" y="1057" as="geometry" />
+        </mxCell>
+        <mxCell id="WOf8Nnxk2o44vjPwtIvC-322" parent="1" style="shape=ellipse;rounded=0;whiteSpace=wrap;html=0;fillColor=#172e43;strokeColor=#172e43;strokeWidth=1.5;fontFamily=Arial;fontSize=1;fontColor=#172e43;align=center;verticalAlign=middle;spacing=5;" value="" vertex="1">
+          <mxGeometry height="6" width="6" x="707" y="1262" as="geometry" />
+        </mxCell>
+        <mxCell id="WOf8Nnxk2o44vjPwtIvC-323" parent="1" style="shape=ellipse;rounded=0;whiteSpace=wrap;html=0;fillColor=#172e43;strokeColor=#172e43;strokeWidth=1.5;fontFamily=Arial;fontSize=1;fontColor=#172e43;align=center;verticalAlign=middle;spacing=5;" value="" vertex="1">
+          <mxGeometry height="6" width="6" x="1567" y="442" as="geometry" />
+        </mxCell>
+        <UserObject label="" tooltip="D01: Несёт содержимое регистра, выбранного для первого чтения. Здесь идёт само число, а не номер регистра." line_ids="D01" id="WOf8Nnxk2o44vjPwtIvC-324">
+          <mxCell edge="1" parent="1" source="WOf8Nnxk2o44vjPwtIvC-283" style="edgeStyle=none;noEdgeStyle=1;rounded=0;orthogonal=1;jettySize=auto;html=0;strokeColor=#172e43;strokeWidth=1.8;endArrow=block;endFill=1;endSize=7;startArrow=none;exitX=0.225;exitY=1;exitDx=0;exitDy=0;entryX=0.13636;entryY=0;entryDx=0;entryDy=0;jumpStyle=arc;jumpSize=6;" target="WOf8Nnxk2o44vjPwtIvC-289">
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points">
+                <mxPoint x="740" y="405" />
+                <mxPoint x="620" y="405" />
+              </Array>
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <mxCell id="WOf8Nnxk2o44vjPwtIvC-325" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fillColor=#ffffff;strokeColor=none;fontFamily=Arial;fontSize=12.5;fontColor=#172e43;spacing=2;" value="D01  RF.A [31:0]" vertex="1">
+          <mxGeometry height="22" width="124" x="635" y="378" as="geometry" />
+        </mxCell>
+        <UserObject label="" tooltip="D02: Подаёт текущий адрес команды как обычное число на вычислительный тракт." line_ids="D02" id="WOf8Nnxk2o44vjPwtIvC-326">
+          <mxCell edge="1" parent="1" source="WOf8Nnxk2o44vjPwtIvC-286" style="edgeStyle=none;noEdgeStyle=1;rounded=0;orthogonal=1;jettySize=auto;html=0;strokeColor=#172e43;strokeWidth=1.8;endArrow=block;endFill=1;endSize=7;startArrow=none;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;jumpStyle=arc;jumpSize=6;" target="WOf8Nnxk2o44vjPwtIvC-289">
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points">
+                <mxPoint x="340" y="465" />
+                <mxPoint x="340" y="445" />
+                <mxPoint x="700" y="445" />
+              </Array>
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <mxCell id="WOf8Nnxk2o44vjPwtIvC-327" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fillColor=#ffffff;strokeColor=none;fontFamily=Arial;fontSize=12.5;fontColor=#172e43;spacing=2;" value="D02  PC" vertex="1">
+          <mxGeometry height="22" width="58.75" x="420" y="420" as="geometry" />
+        </mxCell>
+        <UserObject label="" tooltip="D03: Возвращает выбранное промежуточное число в АЛУ. TMP — четыре внутренние ячейки T0…T3: одна для адресных вычислений, остальные позволяют не потерять операнды и адрес назначения." line_ids="D03" id="WOf8Nnxk2o44vjPwtIvC-328">
+          <mxCell edge="1" parent="1" source="WOf8Nnxk2o44vjPwtIvC-287" style="edgeStyle=none;noEdgeStyle=1;rounded=0;orthogonal=1;jettySize=auto;html=0;strokeColor=#172e43;strokeWidth=1.8;endArrow=block;endFill=1;endSize=7;startArrow=none;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.31818;entryY=0;entryDx=0;entryDy=0;jumpStyle=arc;jumpSize=6;" target="WOf8Nnxk2o44vjPwtIvC-289">
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points">
+                <mxPoint x="550" y="535" />
+                <mxPoint x="550" y="480" />
+                <mxPoint x="660" y="480" />
+              </Array>
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <mxCell id="WOf8Nnxk2o44vjPwtIvC-329" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fillColor=#ffffff;strokeColor=none;fontFamily=Arial;fontSize=12.5;fontColor=#172e43;spacing=2;" value="D03  TMP[tmp_r]" vertex="1">
+          <mxGeometry height="22" width="116.75" x="465" y="465" as="geometry" />
+        </mxCell>
+        <UserObject label="" tooltip="D04: Подаёт нулевое число, все 32 бита равны нулю." line_ids="D04" id="WOf8Nnxk2o44vjPwtIvC-330">
+          <mxCell edge="1" parent="1" source="WOf8Nnxk2o44vjPwtIvC-288" style="edgeStyle=none;noEdgeStyle=1;rounded=0;orthogonal=1;jettySize=auto;html=0;strokeColor=#172e43;strokeWidth=1.8;endArrow=block;endFill=1;endSize=7;startArrow=none;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.68182;entryY=0;entryDx=0;entryDy=0;jumpStyle=arc;jumpSize=6;" target="WOf8Nnxk2o44vjPwtIvC-289">
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points">
+                <mxPoint x="810" y="495" />
+                <mxPoint x="740" y="495" />
+              </Array>
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <mxCell id="WOf8Nnxk2o44vjPwtIvC-331" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fillColor=#ffffff;strokeColor=none;fontFamily=Arial;fontSize=12.5;fontColor=#172e43;spacing=2;" value="D04  0" vertex="1">
+          <mxGeometry height="22" width="51.5" x="770" y="470" as="geometry" />
+        </mxCell>
+        <UserObject label="" tooltip="D05: Несёт содержимое второго независимо выбранного регистра. Два порта чтения позволяют читать D0 и D1 одновременно." line_ids="D05" id="WOf8Nnxk2o44vjPwtIvC-332">
+          <mxCell edge="1" parent="1" source="WOf8Nnxk2o44vjPwtIvC-283" style="edgeStyle=none;noEdgeStyle=1;rounded=0;orthogonal=1;jettySize=auto;html=0;strokeColor=#172e43;strokeWidth=1.8;endArrow=block;endFill=1;endSize=7;startArrow=none;exitX=0.75;exitY=1;exitDx=0;exitDy=0;entryX=0.13636;entryY=0;entryDx=0;entryDy=0;jumpStyle=arc;jumpSize=6;" target="WOf8Nnxk2o44vjPwtIvC-290">
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points">
+                <mxPoint x="950" y="335" />
+                <mxPoint x="980" y="335" />
+              </Array>
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <mxCell id="WOf8Nnxk2o44vjPwtIvC-333" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fillColor=#ffffff;strokeColor=none;fontFamily=Arial;fontSize=12.5;fontColor=#172e43;spacing=2;" value="D05  RF.B [31:0]" vertex="1">
+          <mxGeometry height="22" width="124" x="1000" y="365" as="geometry" />
+        </mxCell>
+        <UserObject label="" tooltip="D06: Подаёт число, которое только что прочитали из памяти, в АЛУ. Операция PASS_R просто пропускает его дальше.&#xa;&#xa;D31: Возвращает текущее содержимое MDR в вычислительный тракт. Это продолжение D06 через именованный порт." line_ids="D06/D31" id="WOf8Nnxk2o44vjPwtIvC-334">
+          <mxCell edge="1" parent="1" source="WOf8Nnxk2o44vjPwtIvC-293" style="edgeStyle=none;noEdgeStyle=1;rounded=0;orthogonal=1;jettySize=auto;html=0;strokeColor=#172e43;strokeWidth=1.8;endArrow=block;endFill=1;endSize=7;startArrow=none;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.36364;entryY=0;entryDx=0;entryDy=0;jumpStyle=arc;jumpSize=6;" target="WOf8Nnxk2o44vjPwtIvC-290">
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points">
+                <mxPoint x="1260" y="445" />
+                <mxPoint x="1260" y="480" />
+                <mxPoint x="1030" y="480" />
+              </Array>
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <mxCell id="WOf8Nnxk2o44vjPwtIvC-335" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fillColor=#ffffff;strokeColor=none;fontFamily=Arial;fontSize=12.5;fontColor=#172e43;spacing=2;" value="D06/D31  MDR" vertex="1">
+          <mxGeometry height="22" width="95" x="1110" y="483" as="geometry" />
+        </mxCell>
+        <UserObject label="" tooltip="D07: Подаёт константу или смещение из расширения команды. Короткое смещение предварительно расширено со знаком.&#xa;&#xa;D33: Выдаёт выбранный литерал или смещение. Выбор текущего поля входит в ext_mode: источник, назначение либо цель." line_ids="D07/D33" id="WOf8Nnxk2o44vjPwtIvC-336">
+          <mxCell edge="1" parent="1" source="WOf8Nnxk2o44vjPwtIvC-292" style="edgeStyle=none;noEdgeStyle=1;rounded=0;orthogonal=1;jettySize=auto;html=0;strokeColor=#172e43;strokeWidth=1.8;endArrow=block;endFill=1;endSize=7;startArrow=none;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.59091;entryY=0;entryDx=0;entryDy=0;jumpStyle=arc;jumpSize=6;" target="WOf8Nnxk2o44vjPwtIvC-290">
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points">
+                <mxPoint x="1180" y="270" />
+                <mxPoint x="1180" y="460" />
+                <mxPoint x="1080" y="460" />
+              </Array>
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <mxCell id="WOf8Nnxk2o44vjPwtIvC-337" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fillColor=#ffffff;strokeColor=none;fontFamily=Arial;fontSize=12.5;fontColor=#172e43;spacing=2;" value="D07/D33  EXT.value" vertex="1">
+          <mxGeometry height="22" width="138.5" x="1060" y="280" as="geometry" />
+        </mxCell>
+        <UserObject label="" tooltip="D08: Подаёт небольшую константу. K выбирается тем же полем sel_inc, что и шаг INC." line_ids="D08" id="WOf8Nnxk2o44vjPwtIvC-338">
+          <mxCell edge="1" parent="1" source="WOf8Nnxk2o44vjPwtIvC-291" style="edgeStyle=none;noEdgeStyle=1;rounded=0;orthogonal=1;jettySize=auto;html=0;strokeColor=#172e43;strokeWidth=1.8;endArrow=block;endFill=1;endSize=7;startArrow=none;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.81818;entryY=0;entryDx=0;entryDy=0;jumpStyle=arc;jumpSize=6;" target="WOf8Nnxk2o44vjPwtIvC-290">
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points">
+                <mxPoint x="1245" y="500" />
+                <mxPoint x="1130" y="500" />
+              </Array>
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <mxCell id="WOf8Nnxk2o44vjPwtIvC-339" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fillColor=#ffffff;strokeColor=none;fontFamily=Arial;fontSize=12.5;fontColor=#172e43;spacing=2;" value="D08  K" vertex="1">
+          <mxGeometry height="22" width="51.5" x="1175" y="503" as="geometry" />
+        </mxCell>
+        <UserObject label="" tooltip="D09: Передаёт ровно один из четырёх левых источников. MUX ничего не складывает: он только выбирает." line_ids="D09" id="WOf8Nnxk2o44vjPwtIvC-340">
+          <mxCell edge="1" parent="1" source="WOf8Nnxk2o44vjPwtIvC-289" style="edgeStyle=none;noEdgeStyle=1;rounded=0;orthogonal=1;jettySize=auto;html=0;strokeColor=#172e43;strokeWidth=1.8;endArrow=block;endFill=1;endSize=7;startArrow=none;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.26316;entryY=0;entryDx=0;entryDy=0;jumpStyle=arc;jumpSize=6;" target="WOf8Nnxk2o44vjPwtIvC-295">
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points">
+                <mxPoint x="700" y="685" />
+                <mxPoint x="800" y="685" />
+              </Array>
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <mxCell id="WOf8Nnxk2o44vjPwtIvC-341" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fillColor=#ffffff;strokeColor=none;fontFamily=Arial;fontSize=12.5;fontColor=#172e43;spacing=2;" value="D09  L [31:0]" vertex="1">
+          <mxGeometry height="22" width="102.25" x="690" y="710" as="geometry" />
+        </mxCell>
+        <UserObject label="" tooltip="D10: Передаёт ровно один из четырёх правых источников." line_ids="D10" id="WOf8Nnxk2o44vjPwtIvC-342">
+          <mxCell edge="1" parent="1" source="WOf8Nnxk2o44vjPwtIvC-290" style="edgeStyle=none;noEdgeStyle=1;rounded=0;orthogonal=1;jettySize=auto;html=0;strokeColor=#172e43;strokeWidth=1.8;endArrow=block;endFill=1;endSize=7;startArrow=none;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.73684;entryY=0;entryDx=0;entryDy=0;jumpStyle=arc;jumpSize=6;" target="WOf8Nnxk2o44vjPwtIvC-295">
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points">
+                <mxPoint x="1060" y="685" />
+                <mxPoint x="980" y="685" />
+              </Array>
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <mxCell id="WOf8Nnxk2o44vjPwtIvC-343" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fillColor=#ffffff;strokeColor=none;fontFamily=Arial;fontSize=12.5;fontColor=#172e43;spacing=2;" value="D10  R [31:0]" vertex="1">
+          <mxGeometry height="22" width="102.25" x="990" y="710" as="geometry" />
+        </mxCell>
+        <UserObject label="" tooltip="D11: Передаёт вычисленный результат до нормализации размера. АЛУ учитывает .b/.l уже во время операции и расчёта флагов." line_ids="D11" id="WOf8Nnxk2o44vjPwtIvC-344">
+          <mxCell edge="1" parent="1" source="WOf8Nnxk2o44vjPwtIvC-295" style="edgeStyle=none;noEdgeStyle=1;rounded=0;orthogonal=1;jettySize=auto;html=0;strokeColor=#172e43;strokeWidth=1.8;endArrow=block;endFill=1;endSize=7;startArrow=none;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;jumpStyle=arc;jumpSize=6;" target="WOf8Nnxk2o44vjPwtIvC-297">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="WOf8Nnxk2o44vjPwtIvC-345" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fillColor=#ffffff;strokeColor=none;fontFamily=Arial;fontSize=12.5;fontColor=#172e43;spacing=2;" value="D11  result" vertex="1">
+          <mxGeometry height="22" width="87.75" x="800" y="897" as="geometry" />
+        </mxCell>
+        <UserObject label="" tooltip="D12: Это единственный источник общей шины результата. Для .l пропускаются все биты, для .b младший байт дополняется нулями до 32 бит." line_ids="D12" id="WOf8Nnxk2o44vjPwtIvC-346">
+          <mxCell edge="1" parent="1" source="WOf8Nnxk2o44vjPwtIvC-297" style="edgeStyle=none;noEdgeStyle=1;rounded=0;orthogonal=1;jettySize=auto;html=0;strokeColor=#172e43;strokeWidth=1.8;endArrow=block;endFill=1;endSize=7;startArrow=none;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0.5;entryDx=0;entryDy=0;jumpStyle=arc;jumpSize=6;" target="WOf8Nnxk2o44vjPwtIvC-314">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="WOf8Nnxk2o44vjPwtIvC-347" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fillColor=#ffffff;strokeColor=none;fontFamily=Arial;fontSize=12.5;fontColor=#172e43;spacing=2;" value="D12  BUS" vertex="1">
+          <mxGeometry height="22" width="66" x="900" y="1010" as="geometry" />
+        </mxCell>
+        <UserObject label="" tooltip="D13: Передаёт кандидаты четырёх флагов. flags_mode определяет, например, вычислять V/C или очищать их. Регистр FLAGS меняется только при latch_flags=1." line_ids="D13" id="WOf8Nnxk2o44vjPwtIvC-348">
+          <mxCell edge="1" parent="1" source="WOf8Nnxk2o44vjPwtIvC-295" style="edgeStyle=none;noEdgeStyle=1;rounded=0;orthogonal=1;jettySize=auto;html=0;strokeColor=#172e43;strokeWidth=1.8;endArrow=block;endFill=1;endSize=7;startArrow=none;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.35;entryDx=0;entryDy=0;jumpStyle=arc;jumpSize=6;" target="WOf8Nnxk2o44vjPwtIvC-296">
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points">
+                <mxPoint x="1130" y="815" />
+                <mxPoint x="1130" y="818" />
+              </Array>
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <mxCell id="WOf8Nnxk2o44vjPwtIvC-349" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fillColor=#ffffff;strokeColor=none;fontFamily=Arial;fontSize=12.5;fontColor=#172e43;spacing=2;" value="D13  NZVC" vertex="1">
+          <mxGeometry height="22" width="73.25" x="1090" y="778" as="geometry" />
+        </mxCell>
+        <UserObject label="" tooltip="D16: Подаёт результат на вход записи регистрового файла. Выбранный регистр изменится только на фронте такта при rf_we=1." line_ids="D16" id="WOf8Nnxk2o44vjPwtIvC-350">
+          <mxCell edge="1" parent="1" source="WOf8Nnxk2o44vjPwtIvC-312" style="edgeStyle=none;noEdgeStyle=1;rounded=0;orthogonal=1;jettySize=auto;html=0;strokeColor=#172e43;strokeWidth=1.8;endArrow=block;endFill=1;endSize=7;startArrow=none;exitX=0.5;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;jumpStyle=arc;jumpSize=6;" target="WOf8Nnxk2o44vjPwtIvC-283">
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points">
+                <mxPoint x="560" y="235" />
+              </Array>
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <mxCell id="WOf8Nnxk2o44vjPwtIvC-351" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fillColor=#ffffff;strokeColor=none;fontFamily=Arial;fontSize=12.5;fontColor=#172e43;spacing=2;" value="D16  wd" vertex="1">
+          <mxGeometry height="22" width="58.75" x="570" y="208" as="geometry" />
+        </mxCell>
+        <UserObject label="" tooltip="D17: Подаёт результат в выбранную временную ячейку T0…T3. Старое значение читается до фронта, новое появляется после фронта. Остальные ячейки удерживаются." line_ids="D17" id="WOf8Nnxk2o44vjPwtIvC-352">
+          <mxCell edge="1" parent="1" source="WOf8Nnxk2o44vjPwtIvC-311" style="edgeStyle=none;noEdgeStyle=1;rounded=0;orthogonal=1;jettySize=auto;html=0;strokeColor=#172e43;strokeWidth=1.8;endArrow=block;endFill=1;endSize=7;startArrow=none;exitX=0.5;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;jumpStyle=arc;jumpSize=6;" target="WOf8Nnxk2o44vjPwtIvC-287">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="WOf8Nnxk2o44vjPwtIvC-353" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fillColor=#ffffff;strokeColor=none;fontFamily=Arial;fontSize=12.5;fontColor=#172e43;spacing=2;" value="D17  D" vertex="1">
+          <mxGeometry height="22" width="51.5" x="450" y="685" as="geometry" />
+        </mxCell>
+        <UserObject label="" tooltip="D18: Подаёт текущий PC в отдельный сумматор увеличения адреса. Он независим от основного АЛУ." line_ids="D18" id="WOf8Nnxk2o44vjPwtIvC-354">
+          <mxCell edge="1" parent="1" source="WOf8Nnxk2o44vjPwtIvC-286" style="edgeStyle=none;noEdgeStyle=1;rounded=0;orthogonal=1;jettySize=auto;html=0;strokeColor=#172e43;strokeWidth=1.8;endArrow=block;endFill=1;endSize=7;startArrow=none;exitX=0;exitY=0.4;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;jumpStyle=arc;jumpSize=6;" target="WOf8Nnxk2o44vjPwtIvC-284">
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points">
+                <mxPoint x="70" y="458" />
+                <mxPoint x="70" y="250" />
+              </Array>
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <mxCell id="WOf8Nnxk2o44vjPwtIvC-355" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fillColor=#ffffff;strokeColor=none;fontFamily=Arial;fontSize=12.5;fontColor=#172e43;spacing=2;" value="D18  PC" vertex="1">
+          <mxGeometry height="22" width="58.75" x="10" y="395" as="geometry" />
+        </mxCell>
+        <UserObject label="" tooltip="D19: Подаёт адрес следующей прочитанной части команды. Это не всегда PC+4." line_ids="D19" id="WOf8Nnxk2o44vjPwtIvC-356">
+          <mxCell edge="1" parent="1" source="WOf8Nnxk2o44vjPwtIvC-284" style="edgeStyle=none;noEdgeStyle=1;rounded=0;orthogonal=1;jettySize=auto;html=0;strokeColor=#172e43;strokeWidth=1.8;endArrow=block;endFill=1;endSize=7;startArrow=none;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;jumpStyle=arc;jumpSize=6;" target="WOf8Nnxk2o44vjPwtIvC-285">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="WOf8Nnxk2o44vjPwtIvC-357" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fillColor=#ffffff;strokeColor=none;fontFamily=Arial;fontSize=12.5;fontColor=#172e43;spacing=2;" value="D19  PC+K" vertex="1">
+          <mxGeometry height="22" width="73.25" x="205" y="282" as="geometry" />
+        </mxCell>
+        <UserObject label="" tooltip="D20: Подаёт произвольный новый адрес команды. По этому пути выполняются jmp, взятый условный переход и rts." line_ids="D20" id="WOf8Nnxk2o44vjPwtIvC-358">
+          <mxCell edge="1" parent="1" source="WOf8Nnxk2o44vjPwtIvC-310" style="edgeStyle=none;noEdgeStyle=1;rounded=0;orthogonal=1;jettySize=auto;html=0;strokeColor=#172e43;strokeWidth=1.8;endArrow=block;endFill=1;endSize=7;startArrow=none;exitX=0.5;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;jumpStyle=arc;jumpSize=6;" target="WOf8Nnxk2o44vjPwtIvC-285">
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points">
+                <mxPoint x="300" y="355" />
+              </Array>
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <mxCell id="WOf8Nnxk2o44vjPwtIvC-359" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fillColor=#ffffff;strokeColor=none;fontFamily=Arial;fontSize=12.5;fontColor=#172e43;spacing=2;" value="D20  BUS" vertex="1">
+          <mxGeometry height="22" width="66" x="305" y="565" as="geometry" />
+        </mxCell>
+        <UserObject label="" tooltip="D21: Подаёт выбранный новый адрес на вход PC. Сам выбор не меняет PC до разрешённого фронта такта." line_ids="D21" id="WOf8Nnxk2o44vjPwtIvC-360">
+          <mxCell edge="1" parent="1" source="WOf8Nnxk2o44vjPwtIvC-285" style="edgeStyle=none;noEdgeStyle=1;rounded=0;orthogonal=1;jettySize=auto;html=0;strokeColor=#172e43;strokeWidth=1.8;endArrow=block;endFill=1;endSize=7;startArrow=none;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;jumpStyle=arc;jumpSize=6;" target="WOf8Nnxk2o44vjPwtIvC-286">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="WOf8Nnxk2o44vjPwtIvC-361" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fillColor=#ffffff;strokeColor=none;fontFamily=Arial;fontSize=12.5;fontColor=#172e43;spacing=2;" value="D21  new PC" vertex="1">
+          <mxGeometry height="22" width="87.75" x="115" y="399" as="geometry" />
+        </mxCell>
+        <UserObject label="" tooltip="D22: Подаёт адрес команды в тот же адресный тракт, который используется для данных." line_ids="D22" id="WOf8Nnxk2o44vjPwtIvC-362">
+          <mxCell edge="1" parent="1" source="WOf8Nnxk2o44vjPwtIvC-286" style="edgeStyle=none;noEdgeStyle=1;rounded=0;orthogonal=1;jettySize=auto;html=0;strokeColor=#a45b22;strokeWidth=1.8;endArrow=block;endFill=1;endSize=7;startArrow=none;exitX=1;exitY=0.8;exitDx=0;exitDy=0;entryX=0.3125;entryY=0;entryDx=0;entryDy=0;jumpStyle=arc;jumpSize=6;" target="WOf8Nnxk2o44vjPwtIvC-299">
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points">
+                <mxPoint x="325" y="486" />
+                <mxPoint x="325" y="1085" />
+                <mxPoint x="550" y="1085" />
+              </Array>
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <mxCell id="WOf8Nnxk2o44vjPwtIvC-363" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fillColor=#ffffff;strokeColor=none;fontFamily=Arial;fontSize=12.5;fontColor=#a45b22;spacing=2;" value="D22  PC" vertex="1">
+          <mxGeometry height="22" width="58.75" x="338" y="915" as="geometry" />
+        </mxCell>
+        <UserObject label="" tooltip="D23: Подаёт вычисленный адрес данных: например, A6−4. Это адрес, а не значение по этому адресу." line_ids="D23" id="WOf8Nnxk2o44vjPwtIvC-364">
+          <mxCell edge="1" parent="1" source="WOf8Nnxk2o44vjPwtIvC-313" style="edgeStyle=none;noEdgeStyle=1;rounded=0;orthogonal=1;jettySize=auto;html=0;strokeColor=#a45b22;strokeWidth=1.8;endArrow=block;endFill=1;endSize=7;startArrow=none;exitX=0.5;exitY=0.5;exitDx=0;exitDy=0;entryX=0.75;entryY=0;entryDx=0;entryDy=0;jumpStyle=arc;jumpSize=6;" target="WOf8Nnxk2o44vjPwtIvC-299">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="WOf8Nnxk2o44vjPwtIvC-365" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fillColor=#ffffff;strokeColor=none;fontFamily=Arial;fontSize=12.5;fontColor=#a45b22;spacing=2;" value="D23  BUS" vertex="1">
+          <mxGeometry height="22" width="66" x="565" y="1075" as="geometry" />
+        </mxCell>
+        <UserObject label="" tooltip="D24: Подаёт выбранный адрес в MAR, который удержит его во время доступа к памяти." line_ids="D24" id="WOf8Nnxk2o44vjPwtIvC-366">
+          <mxCell edge="1" parent="1" source="WOf8Nnxk2o44vjPwtIvC-299" style="edgeStyle=none;noEdgeStyle=1;rounded=0;orthogonal=1;jettySize=auto;html=0;strokeColor=#a45b22;strokeWidth=1.8;endArrow=block;endFill=1;endSize=7;startArrow=none;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;jumpStyle=arc;jumpSize=6;" target="WOf8Nnxk2o44vjPwtIvC-300">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="WOf8Nnxk2o44vjPwtIvC-367" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fillColor=#ffffff;strokeColor=none;fontFamily=Arial;fontSize=12.5;fontColor=#a45b22;spacing=2;" value="D24  address" vertex="1">
+          <mxGeometry height="22" width="95" x="590" y="1190" as="geometry" />
+        </mxCell>
+        <UserObject label="" tooltip="D25: Подаёт сохранённый адрес в подсистему общей памяти и портов." line_ids="D25" id="WOf8Nnxk2o44vjPwtIvC-368">
+          <mxCell edge="1" parent="1" source="WOf8Nnxk2o44vjPwtIvC-300" style="edgeStyle=none;noEdgeStyle=1;rounded=0;orthogonal=1;jettySize=auto;html=0;strokeColor=#a45b22;strokeWidth=1.8;endArrow=none;endFill=1;endSize=7;startArrow=none;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0.5;entryDx=0;entryDy=0;jumpStyle=arc;jumpSize=6;" target="WOf8Nnxk2o44vjPwtIvC-322">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="WOf8Nnxk2o44vjPwtIvC-369" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fillColor=#ffffff;strokeColor=none;fontFamily=Arial;fontSize=12.5;fontColor=#a45b22;spacing=2;" value="D25  MAR" vertex="1">
+          <mxGeometry height="22" width="66" x="655" y="1235" as="geometry" />
+        </mxCell>
+        <UserObject label="" tooltip="M01: Проверяет, относится ли адрес к RAM, входному или выходному порту. Никаких данных по этой линии не идёт." line_ids="M01" id="WOf8Nnxk2o44vjPwtIvC-370">
+          <mxCell edge="1" parent="1" source="WOf8Nnxk2o44vjPwtIvC-322" style="edgeStyle=none;noEdgeStyle=1;rounded=0;orthogonal=1;jettySize=auto;html=0;strokeColor=#a45b22;strokeWidth=1.8;endArrow=block;endFill=1;endSize=7;startArrow=none;exitX=0.5;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.4;entryDx=0;entryDy=0;jumpStyle=arc;jumpSize=6;" target="WOf8Nnxk2o44vjPwtIvC-302">
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points">
+                <mxPoint x="710" y="1404" />
+              </Array>
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <mxCell id="WOf8Nnxk2o44vjPwtIvC-371" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fillColor=#ffffff;strokeColor=none;fontFamily=Arial;fontSize=12.5;fontColor=#a45b22;spacing=2;" value="M01  addr" vertex="1">
+          <mxGeometry height="22" width="73.25" x="710" y="1350" as="geometry" />
+        </mxCell>
+        <UserObject label="" tooltip="M02: Передаёт адрес в общую память команд и данных. Вход RAM активируется только при выборе RAM." line_ids="M02" id="WOf8Nnxk2o44vjPwtIvC-372">
+          <mxCell edge="1" parent="1" source="WOf8Nnxk2o44vjPwtIvC-322" style="edgeStyle=none;noEdgeStyle=1;rounded=0;orthogonal=1;jettySize=auto;html=0;strokeColor=#a45b22;strokeWidth=1.8;endArrow=block;endFill=1;endSize=7;startArrow=none;exitX=0.5;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.35;entryDx=0;entryDy=0;jumpStyle=arc;jumpSize=6;" target="WOf8Nnxk2o44vjPwtIvC-301">
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points">
+                <mxPoint x="710" y="1280.5" />
+              </Array>
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <mxCell id="WOf8Nnxk2o44vjPwtIvC-373" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fillColor=#ffffff;strokeColor=none;fontFamily=Arial;fontSize=12.5;fontColor=#a45b22;spacing=2;" value="M02  addr" vertex="1">
+          <mxGeometry height="22" width="73.25" x="815" y="1251" as="geometry" />
+        </mxCell>
+        <UserObject label="" tooltip="D26: Подаёт вычисленное число в тракт подготовки записи в память." line_ids="D26" id="WOf8Nnxk2o44vjPwtIvC-374">
+          <mxCell edge="1" parent="1" source="WOf8Nnxk2o44vjPwtIvC-315" style="edgeStyle=none;noEdgeStyle=1;rounded=0;orthogonal=1;jettySize=auto;html=0;strokeColor=#172e43;strokeWidth=1.8;endArrow=block;endFill=1;endSize=7;startArrow=none;exitX=0.5;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.8;entryDx=0;entryDy=0;jumpStyle=arc;jumpSize=6;" target="WOf8Nnxk2o44vjPwtIvC-294">
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points">
+                <mxPoint x="1550" y="602" />
+              </Array>
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <mxCell id="WOf8Nnxk2o44vjPwtIvC-375" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fillColor=#ffffff;strokeColor=none;fontFamily=Arial;fontSize=12.5;fontColor=#172e43;spacing=2;" value="D26  BUS" vertex="1">
+          <mxGeometry height="22" width="66" x="1515" y="650" as="geometry" />
+        </mxCell>
+        <UserObject label="" tooltip="D27: Принимает результат чтения общей памяти или входного порта.&#xa;&#xa;M06: Выбирает ровно один источник чтения и возвращает его в MDR через D27/D28." line_ids="D27/M06" id="WOf8Nnxk2o44vjPwtIvC-376">
+          <mxCell edge="1" parent="1" source="WOf8Nnxk2o44vjPwtIvC-303" style="edgeStyle=none;noEdgeStyle=1;rounded=0;orthogonal=1;jettySize=auto;html=0;strokeColor=#172e43;strokeWidth=1.8;endArrow=block;endFill=1;endSize=7;startArrow=none;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=1;entryY=0.25;entryDx=0;entryDy=0;jumpStyle=arc;jumpSize=6;" target="WOf8Nnxk2o44vjPwtIvC-294">
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points">
+                <mxPoint x="1445" y="965" />
+                <mxPoint x="1615" y="965" />
+                <mxPoint x="1615" y="552.5" />
+              </Array>
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <mxCell id="WOf8Nnxk2o44vjPwtIvC-377" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fillColor=#ffffff;strokeColor=none;fontFamily=Arial;fontSize=12.5;fontColor=#172e43;spacing=2;" value="D27/M06  MEM.rd" vertex="1">
+          <mxGeometry height="22" width="116.75" x="1480" y="870" as="geometry" />
+        </mxCell>
+        <UserObject label="" tooltip="D28: Запоминает выбранное значение: прочитанное либо подготовленное к записи. MDR не хранит адрес." line_ids="D28" id="WOf8Nnxk2o44vjPwtIvC-378">
+          <mxCell edge="1" parent="1" source="WOf8Nnxk2o44vjPwtIvC-294" style="edgeStyle=none;noEdgeStyle=1;rounded=0;orthogonal=1;jettySize=auto;html=0;strokeColor=#172e43;strokeWidth=1.8;endArrow=block;endFill=1;endSize=7;startArrow=none;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;jumpStyle=arc;jumpSize=6;" target="WOf8Nnxk2o44vjPwtIvC-293">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="WOf8Nnxk2o44vjPwtIvC-379" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fillColor=#ffffff;strokeColor=none;fontFamily=Arial;fontSize=12.5;fontColor=#172e43;spacing=2;" value="D28  data" vertex="1">
+          <mxGeometry height="22" width="73.25" x="1515" y="490" as="geometry" />
+        </mxCell>
+        <UserObject label="" tooltip="D29: Подаёт начальную часть команды в регистр IR. Служебные расширения команды читаются отдельно." line_ids="D29" id="WOf8Nnxk2o44vjPwtIvC-380">
+          <mxCell edge="1" parent="1" source="WOf8Nnxk2o44vjPwtIvC-293" style="edgeStyle=none;noEdgeStyle=1;rounded=0;orthogonal=1;jettySize=auto;html=0;strokeColor=#172e43;strokeWidth=1.8;endArrow=block;endFill=1;endSize=7;startArrow=none;exitX=0;exitY=0.25;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;jumpStyle=arc;jumpSize=6;" target="WOf8Nnxk2o44vjPwtIvC-298">
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points">
+                <mxPoint x="1300" y="427.5" />
+                <mxPoint x="1300" y="665" />
+                <mxPoint x="1430" y="665" />
+              </Array>
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <mxCell id="WOf8Nnxk2o44vjPwtIvC-381" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fillColor=#ffffff;strokeColor=none;fontFamily=Arial;fontSize=12.5;fontColor=#172e43;spacing=2;" value="D29  opcode" vertex="1">
+          <mxGeometry height="22" width="87.75" x="1355" y="640" as="geometry" />
+        </mxCell>
+        <UserObject label="" tooltip="D30: Загружает очередное расширение в EXT. EXT — маленький банк полей, а не один перезаписываемый регистр: хранит литералы обоих операндов, смещения и индексные метаданные." line_ids="D30" id="WOf8Nnxk2o44vjPwtIvC-382">
+          <mxCell edge="1" parent="1" source="WOf8Nnxk2o44vjPwtIvC-293" style="edgeStyle=none;noEdgeStyle=1;rounded=0;orthogonal=1;jettySize=auto;html=0;strokeColor=#172e43;strokeWidth=1.8;endArrow=block;endFill=1;endSize=7;startArrow=none;exitX=1;exitY=0.2;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;jumpStyle=arc;jumpSize=6;" target="WOf8Nnxk2o44vjPwtIvC-292">
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points">
+                <mxPoint x="1565" y="424" />
+                <mxPoint x="1565" y="335" />
+                <mxPoint x="1435" y="335" />
+              </Array>
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <mxCell id="WOf8Nnxk2o44vjPwtIvC-383" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fillColor=#ffffff;strokeColor=none;fontFamily=Arial;fontSize=12.5;fontColor=#172e43;spacing=2;" value="D30  extension" vertex="1">
+          <mxGeometry height="22" width="109.5" x="1410" y="341" as="geometry" />
+        </mxCell>
+        <UserObject label="" tooltip="D32: Подаёт подготовленные данные в подсистему памяти. При чтении эта линия тоже существует, но запись отключена." line_ids="D32" id="WOf8Nnxk2o44vjPwtIvC-384">
+          <mxCell edge="1" parent="1" source="WOf8Nnxk2o44vjPwtIvC-293" style="edgeStyle=none;noEdgeStyle=1;rounded=0;orthogonal=1;jettySize=auto;html=0;strokeColor=#172e43;strokeWidth=1.8;endArrow=none;endFill=1;endSize=7;startArrow=none;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0.5;entryDx=0;entryDy=0;jumpStyle=arc;jumpSize=6;" target="WOf8Nnxk2o44vjPwtIvC-323">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="WOf8Nnxk2o44vjPwtIvC-385" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fillColor=#ffffff;strokeColor=none;fontFamily=Arial;fontSize=12.5;fontColor=#172e43;spacing=2;" value="D32  wd" vertex="1">
+          <mxGeometry height="22" width="58.75" x="1510" y="418" as="geometry" />
+        </mxCell>
+        <UserObject label="" tooltip="M03: Подаёт записываемое число на вход RAM. mem_size определяет, сколько младших байтов записать." line_ids="M03" id="WOf8Nnxk2o44vjPwtIvC-386">
+          <mxCell edge="1" parent="1" source="WOf8Nnxk2o44vjPwtIvC-323" style="edgeStyle=none;noEdgeStyle=1;rounded=0;orthogonal=1;jettySize=auto;html=0;strokeColor=#172e43;strokeWidth=1.8;endArrow=block;endFill=1;endSize=7;startArrow=none;exitX=0.5;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.78;entryDx=0;entryDy=0;jumpStyle=arc;jumpSize=6;" target="WOf8Nnxk2o44vjPwtIvC-301">
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points">
+                <mxPoint x="1570" y="1379.4" />
+              </Array>
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <mxCell id="WOf8Nnxk2o44vjPwtIvC-387" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fillColor=#ffffff;strokeColor=none;fontFamily=Arial;fontSize=12.5;fontColor=#172e43;spacing=2;" value="M03  MDR" vertex="1">
+          <mxGeometry height="22" width="66" x="1510" y="1350" as="geometry" />
+        </mxCell>
+        <UserObject label="" tooltip="M04: Несёт прочитанные из общей памяти байты, собранные в число. Для .b используется младший байт." line_ids="M04" id="WOf8Nnxk2o44vjPwtIvC-388">
+          <mxCell edge="1" parent="1" source="WOf8Nnxk2o44vjPwtIvC-301" style="edgeStyle=none;noEdgeStyle=1;rounded=0;orthogonal=1;jettySize=auto;html=0;strokeColor=#172e43;strokeWidth=1.8;endArrow=block;endFill=1;endSize=7;startArrow=none;exitX=0.55;exitY=0;exitDx=0;exitDy=0;entryX=0;entryY=0.25;entryDx=0;entryDy=0;jumpStyle=arc;jumpSize=6;" target="WOf8Nnxk2o44vjPwtIvC-303">
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points">
+                <mxPoint x="1237" y="1100" />
+              </Array>
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <mxCell id="WOf8Nnxk2o44vjPwtIvC-389" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fillColor=#ffffff;strokeColor=none;fontFamily=Arial;fontSize=12.5;fontColor=#172e43;spacing=2;" value="M04  RAM.rd" vertex="1">
+          <mxGeometry height="22" width="87.75" x="1235" y="1170" as="geometry" />
+        </mxCell>
+        <UserObject label="" tooltip="M05: Несёт очередное входное значение. Для твоей программы это код очередного символа." line_ids="M05" id="WOf8Nnxk2o44vjPwtIvC-390">
+          <mxCell edge="1" parent="1" source="WOf8Nnxk2o44vjPwtIvC-304" style="edgeStyle=none;noEdgeStyle=1;rounded=0;orthogonal=1;jettySize=auto;html=0;strokeColor=#172e43;strokeWidth=1.8;endArrow=block;endFill=1;endSize=7;startArrow=none;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.75;entryDx=0;entryDy=0;jumpStyle=arc;jumpSize=6;" target="WOf8Nnxk2o44vjPwtIvC-303">
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points">
+                <mxPoint x="1585" y="1260" />
+                <mxPoint x="1585" y="1140" />
+              </Array>
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <mxCell id="WOf8Nnxk2o44vjPwtIvC-391" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fillColor=#ffffff;strokeColor=none;fontFamily=Arial;fontSize=12.5;fontColor=#172e43;spacing=2;" value="M05  IN.value" vertex="1">
+          <mxGeometry height="22" width="102.25" x="1530" y="1193" as="geometry" />
+        </mxCell>
+        <UserObject label="" tooltip="M12: Подаёт выводимое число в выходной регистр. Это те же данные, что идут на RAM.wd, но разрешения записи разные." line_ids="M12" id="WOf8Nnxk2o44vjPwtIvC-392">
+          <mxCell edge="1" parent="1" source="WOf8Nnxk2o44vjPwtIvC-323" style="edgeStyle=none;noEdgeStyle=1;rounded=0;orthogonal=1;jettySize=auto;html=0;strokeColor=#172e43;strokeWidth=1.8;endArrow=block;endFill=1;endSize=7;startArrow=none;exitX=0.5;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;jumpStyle=arc;jumpSize=6;" target="WOf8Nnxk2o44vjPwtIvC-305">
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points">
+                <mxPoint x="1570" y="1440" />
+              </Array>
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <mxCell id="WOf8Nnxk2o44vjPwtIvC-393" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fillColor=#ffffff;strokeColor=none;fontFamily=Arial;fontSize=12.5;fontColor=#172e43;spacing=2;" value="M12  wd" vertex="1">
+          <mxGeometry height="22" width="58.75" x="1540" y="1455" as="geometry" />
+        </mxCell>
+        <UserObject label="" tooltip="M13: Источник входных значений. Он находится за границей CPU: в симуляторе это список входных чисел." line_ids="M13" id="WOf8Nnxk2o44vjPwtIvC-394">
+          <mxCell edge="1" parent="1" source="WOf8Nnxk2o44vjPwtIvC-306" style="edgeStyle=none;noEdgeStyle=1;rounded=0;orthogonal=1;jettySize=auto;html=0;strokeColor=#172e43;strokeWidth=1.8;endArrow=block;endFill=1;endSize=7;startArrow=none;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;jumpStyle=arc;jumpSize=6;" target="WOf8Nnxk2o44vjPwtIvC-304">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="WOf8Nnxk2o44vjPwtIvC-395" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fillColor=#ffffff;strokeColor=none;fontFamily=Arial;fontSize=12.5;fontColor=#172e43;spacing=2;" value="M13  input" vertex="1">
+          <mxGeometry height="22" width="80.5" x="1420" y="1176" as="geometry" />
+        </mxCell>
+        <UserObject label="" tooltip="M14: Показывает сохранённое выходное значение внешней среде. Событие записи OUT_REG добавляет значение в выходной поток." line_ids="M14" id="WOf8Nnxk2o44vjPwtIvC-396">
+          <mxCell edge="1" parent="1" source="WOf8Nnxk2o44vjPwtIvC-305" style="edgeStyle=none;noEdgeStyle=1;rounded=0;orthogonal=1;jettySize=auto;html=0;strokeColor=#172e43;strokeWidth=1.8;endArrow=block;endFill=1;endSize=7;startArrow=none;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;jumpStyle=arc;jumpSize=6;" target="WOf8Nnxk2o44vjPwtIvC-307">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="WOf8Nnxk2o44vjPwtIvC-397" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fillColor=#ffffff;strokeColor=none;fontFamily=Arial;fontSize=12.5;fontColor=#172e43;spacing=2;" value="M14  output" vertex="1">
+          <mxGeometry height="22" width="87.75" x="1485" y="1505" as="geometry" />
+        </mxCell>
+        <UserObject label="" tooltip="M07: Выбирает RAM (0) либо IN (1). Декодер учитывает направление обращения. В примерах используются допустимые обращения: IN читается, OUT записывается; чтение OUT не определено." line_ids="M07" id="WOf8Nnxk2o44vjPwtIvC-398">
+          <mxCell edge="1" parent="1" source="WOf8Nnxk2o44vjPwtIvC-302" style="edgeStyle=none;noEdgeStyle=1;rounded=0;orthogonal=1;jettySize=auto;html=0;strokeColor=#287cb5;strokeWidth=1.25;endArrow=block;endFill=1;endSize=7;startArrow=none;exitX=1;exitY=0.1;exitDx=0;exitDy=0;entryX=0.1;entryY=1;entryDx=0;entryDy=0;jumpStyle=arc;jumpSize=6;dashed=1;dashPattern=6 4;" target="WOf8Nnxk2o44vjPwtIvC-303">
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points">
+                <mxPoint x="1035" y="1371" />
+                <mxPoint x="1035" y="1180" />
+                <mxPoint x="1377" y="1180" />
+              </Array>
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <mxCell id="WOf8Nnxk2o44vjPwtIvC-399" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fillColor=#ffffff;strokeColor=none;fontFamily=Arial;fontSize=12.5;fontColor=#287cb5;spacing=2;" value="M07  sel_rd" vertex="1">
+          <mxGeometry height="22" width="87.75" x="1090" y="1155" as="geometry" />
+        </mxCell>
+        <UserObject label="" tooltip="M08: Разрешает чтение RAM только при mem_rd и адресе RAM." line_ids="M08" id="WOf8Nnxk2o44vjPwtIvC-400">
+          <mxCell edge="1" parent="1" source="WOf8Nnxk2o44vjPwtIvC-302" style="edgeStyle=none;noEdgeStyle=1;rounded=0;orthogonal=1;jettySize=auto;html=0;strokeColor=#287cb5;strokeWidth=1.25;endArrow=block;endFill=1;endSize=7;startArrow=none;exitX=0.65;exitY=1;exitDx=0;exitDy=0;entryX=0.15;entryY=1;entryDx=0;entryDy=0;jumpStyle=arc;jumpSize=6;dashed=1;dashPattern=6 4;" target="WOf8Nnxk2o44vjPwtIvC-301">
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points">
+                <mxPoint x="929.5" y="1495" />
+                <mxPoint x="1101" y="1495" />
+              </Array>
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <mxCell id="WOf8Nnxk2o44vjPwtIvC-401" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fillColor=#ffffff;strokeColor=none;fontFamily=Arial;fontSize=12.5;fontColor=#287cb5;spacing=2;" value="M08  ram_re" vertex="1">
+          <mxGeometry height="22" width="87.75" x="960" y="1500" as="geometry" />
+        </mxCell>
+        <UserObject label="" tooltip="M09: Разрешает изменение RAM только при mem_wr и адресе RAM." line_ids="M09" id="WOf8Nnxk2o44vjPwtIvC-402">
+          <mxCell edge="1" parent="1" source="WOf8Nnxk2o44vjPwtIvC-302" style="edgeStyle=none;noEdgeStyle=1;rounded=0;orthogonal=1;jettySize=auto;html=0;strokeColor=#287cb5;strokeWidth=1.25;endArrow=block;endFill=1;endSize=7;startArrow=none;exitX=1;exitY=0.4;exitDx=0;exitDy=0;entryX=0.3;entryY=1;entryDx=0;entryDy=0;jumpStyle=arc;jumpSize=6;dashed=1;dashPattern=6 4;" target="WOf8Nnxk2o44vjPwtIvC-301">
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points">
+                <mxPoint x="1020" y="1404" />
+                <mxPoint x="1020" y="1460" />
+                <mxPoint x="1152" y="1460" />
+              </Array>
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <mxCell id="WOf8Nnxk2o44vjPwtIvC-403" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fillColor=#ffffff;strokeColor=none;fontFamily=Arial;fontSize=12.5;fontColor=#287cb5;spacing=2;" value="M09  ram_we" vertex="1">
+          <mxGeometry height="22" width="87.75" x="1065" y="1470" as="geometry" />
+        </mxCell>
+        <UserObject label="" tooltip="M10: Однократно потребляет очередное входное значение на фронте такта. До фронта значение доступно для захвата в MDR." line_ids="M10" id="WOf8Nnxk2o44vjPwtIvC-404">
+          <mxCell edge="1" parent="1" source="WOf8Nnxk2o44vjPwtIvC-302" style="edgeStyle=none;noEdgeStyle=1;rounded=0;orthogonal=1;jettySize=auto;html=0;strokeColor=#287cb5;strokeWidth=1.25;endArrow=block;endFill=1;endSize=7;startArrow=none;exitX=1;exitY=0.65;exitDx=0;exitDy=0;entryX=0;entryY=0.75;entryDx=0;entryDy=0;jumpStyle=arc;jumpSize=6;dashed=1;dashPattern=6 4;" target="WOf8Nnxk2o44vjPwtIvC-304">
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points">
+                <mxPoint x="1040" y="1431.5" />
+                <mxPoint x="1040" y="1485" />
+                <mxPoint x="1400" y="1485" />
+                <mxPoint x="1400" y="1285" />
+              </Array>
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <mxCell id="WOf8Nnxk2o44vjPwtIvC-405" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fillColor=#ffffff;strokeColor=none;fontFamily=Arial;fontSize=12.5;fontColor=#287cb5;spacing=2;" value="M10  in_rd" vertex="1">
+          <mxGeometry height="22" width="80.5" x="1245" y="1495" as="geometry" />
+        </mxCell>
+        <UserObject label="" tooltip="M11: Разрешает запись выходного значения. В RAM при этом ничего не пишется." line_ids="M11" id="WOf8Nnxk2o44vjPwtIvC-406">
+          <mxCell edge="1" parent="1" source="WOf8Nnxk2o44vjPwtIvC-302" style="edgeStyle=none;noEdgeStyle=1;rounded=0;orthogonal=1;jettySize=auto;html=0;strokeColor=#287cb5;strokeWidth=1.25;endArrow=block;endFill=1;endSize=7;startArrow=none;exitX=1;exitY=0.85;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;jumpStyle=arc;jumpSize=6;dashed=1;dashPattern=6 4;" target="WOf8Nnxk2o44vjPwtIvC-305">
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points">
+                <mxPoint x="1385" y="1453.5" />
+                <mxPoint x="1385" y="1440" />
+              </Array>
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <mxCell id="WOf8Nnxk2o44vjPwtIvC-407" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fillColor=#ffffff;strokeColor=none;fontFamily=Arial;fontSize=12.5;fontColor=#287cb5;spacing=2;" value="M11  out_we" vertex="1">
+          <mxGeometry height="22" width="87.75" x="1230" y="1428" as="geometry" />
+        </mxCell>
+        <mxCell id="WOf8Nnxk2o44vjPwtIvC-408" parent="1" style="shape=rect;rounded=0;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#8a9ba8;strokeWidth=1.5;fontFamily=Arial;fontSize=18;fontColor=#172e43;align=center;verticalAlign=middle;spacing=5;dashed=1;dashPattern=6 4;" value="" vertex="1">
+          <mxGeometry height="465" width="515" x="1680" y="105" as="geometry" />
+        </mxCell>
+        <mxCell id="WOf8Nnxk2o44vjPwtIvC-409" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fillColor=none;strokeColor=none;fontFamily=Arial;fontSize=20;fontColor=#172e43;spacing=2;fontStyle=1;" value="RF · увеличение того же блока" vertex="1">
+          <mxGeometry height="40" width="475" x="1700" y="113" as="geometry" />
+        </mxCell>
+        <mxCell id="WOf8Nnxk2o44vjPwtIvC-410" parent="1" style="shape=rect;rounded=0;whiteSpace=wrap;html=0;fillColor=#f6f8fa;strokeColor=#3e5364;strokeWidth=1.5;fontFamily=Arial;fontSize=16;fontColor=#172e43;align=center;verticalAlign=middle;spacing=5;" value="Write decoder&#xa;rd → byte enables" vertex="1">
+          <mxGeometry height="60" width="210" x="1850" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="WOf8Nnxk2o44vjPwtIvC-411" parent="1" style="shape=rect;rounded=0;whiteSpace=wrap;html=0;fillColor=#f6f8fa;strokeColor=#3e5364;strokeWidth=1.5;fontFamily=Arial;fontSize=16;fontColor=#172e43;align=center;verticalAlign=middle;spacing=5;" value="D0…D7 / A0…A7&#xa;16 × 32 · An: full / Dn: byte/full" vertex="1">
+          <mxGeometry height="70" width="390" x="1740" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="WOf8Nnxk2o44vjPwtIvC-412" parent="1" style="shape=rect;rounded=0;whiteSpace=wrap;html=0;fillColor=#f6f8fa;strokeColor=#3e5364;strokeWidth=1.5;fontFamily=Arial;fontSize=16;fontColor=#172e43;align=center;verticalAlign=middle;spacing=5;" value="MUX_A · 16:1" vertex="1">
+          <mxGeometry height="60" width="170" x="1740" y="455" as="geometry" />
+        </mxCell>
+        <mxCell id="WOf8Nnxk2o44vjPwtIvC-413" parent="1" style="shape=rect;rounded=0;whiteSpace=wrap;html=0;fillColor=#f6f8fa;strokeColor=#3e5364;strokeWidth=1.5;fontFamily=Arial;fontSize=16;fontColor=#172e43;align=center;verticalAlign=middle;spacing=5;" value="MUX_B · 16:1" vertex="1">
+          <mxGeometry height="60" width="170" x="1960" y="455" as="geometry" />
+        </mxCell>
+        <mxCell id="WOf8Nnxk2o44vjPwtIvC-414" parent="1" style="shape=rect;rounded=0;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=none;strokeWidth=1.5;fontFamily=Arial;fontSize=1;fontColor=#172e43;align=center;verticalAlign=middle;spacing=5;" value="" vertex="1">
+          <mxGeometry height="4" width="4" x="1768" y="163" as="geometry" />
+        </mxCell>
+        <mxCell id="WOf8Nnxk2o44vjPwtIvC-415" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;align=center;verticalAlign=middle;fillColor=#ffffff;strokeColor=none;fontFamily=Arial;fontSize=13;fontColor=#172e43;spacing=2;" value="rd" vertex="1">
+          <mxGeometry height="22" width="56" x="1742" y="139" as="geometry" />
+        </mxCell>
+        <mxCell id="WOf8Nnxk2o44vjPwtIvC-416" parent="1" style="shape=rect;rounded=0;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=none;strokeWidth=1.5;fontFamily=Arial;fontSize=1;fontColor=#172e43;align=center;verticalAlign=middle;spacing=5;" value="" vertex="1">
+          <mxGeometry height="4" width="4" x="2108" y="173" as="geometry" />
+        </mxCell>
+        <mxCell id="WOf8Nnxk2o44vjPwtIvC-417" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;align=center;verticalAlign=middle;fillColor=#ffffff;strokeColor=none;fontFamily=Arial;fontSize=13;fontColor=#172e43;spacing=2;" value="we / byte" vertex="1">
+          <mxGeometry height="22" width="56" x="2082" y="149" as="geometry" />
+        </mxCell>
+        <mxCell id="WOf8Nnxk2o44vjPwtIvC-418" parent="1" style="shape=rect;rounded=0;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=none;strokeWidth=1.5;fontFamily=Arial;fontSize=1;fontColor=#172e43;align=center;verticalAlign=middle;spacing=5;" value="" vertex="1">
+          <mxGeometry height="4" width="4" x="1698" y="343" as="geometry" />
+        </mxCell>
+        <mxCell id="WOf8Nnxk2o44vjPwtIvC-419" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;align=center;verticalAlign=middle;fillColor=#ffffff;strokeColor=none;fontFamily=Arial;fontSize=13;fontColor=#172e43;spacing=2;" value="wd" vertex="1">
+          <mxGeometry height="22" width="56" x="1672" y="319" as="geometry" />
+        </mxCell>
+        <mxCell id="WOf8Nnxk2o44vjPwtIvC-420" parent="1" style="shape=rect;rounded=0;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=none;strokeWidth=1.5;fontFamily=Arial;fontSize=1;fontColor=#172e43;align=center;verticalAlign=middle;spacing=5;" value="" vertex="1">
+          <mxGeometry height="4" width="4" x="1698" y="483" as="geometry" />
+        </mxCell>
+        <mxCell id="WOf8Nnxk2o44vjPwtIvC-421" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;align=center;verticalAlign=middle;fillColor=#ffffff;strokeColor=none;fontFamily=Arial;fontSize=13;fontColor=#172e43;spacing=2;" value="ra" vertex="1">
+          <mxGeometry height="22" width="56" x="1672" y="459" as="geometry" />
+        </mxCell>
+        <mxCell id="WOf8Nnxk2o44vjPwtIvC-422" parent="1" style="shape=rect;rounded=0;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=none;strokeWidth=1.5;fontFamily=Arial;fontSize=1;fontColor=#172e43;align=center;verticalAlign=middle;spacing=5;" value="" vertex="1">
+          <mxGeometry height="4" width="4" x="2173" y="483" as="geometry" />
+        </mxCell>
+        <mxCell id="WOf8Nnxk2o44vjPwtIvC-423" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;align=center;verticalAlign=middle;fillColor=#ffffff;strokeColor=none;fontFamily=Arial;fontSize=13;fontColor=#172e43;spacing=2;" value="rb" vertex="1">
+          <mxGeometry height="22" width="56" x="2147" y="459" as="geometry" />
+        </mxCell>
+        <mxCell id="WOf8Nnxk2o44vjPwtIvC-424" parent="1" style="shape=rect;rounded=0;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=none;strokeWidth=1.5;fontFamily=Arial;fontSize=1;fontColor=#172e43;align=center;verticalAlign=middle;spacing=5;" value="" vertex="1">
+          <mxGeometry height="4" width="4" x="1823" y="548" as="geometry" />
+        </mxCell>
+        <mxCell id="WOf8Nnxk2o44vjPwtIvC-425" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;align=center;verticalAlign=middle;fillColor=#ffffff;strokeColor=none;fontFamily=Arial;fontSize=13;fontColor=#172e43;spacing=2;" value="A" vertex="1">
+          <mxGeometry height="22" width="56" x="1797" y="524" as="geometry" />
+        </mxCell>
+        <mxCell id="WOf8Nnxk2o44vjPwtIvC-426" parent="1" style="shape=rect;rounded=0;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=none;strokeWidth=1.5;fontFamily=Arial;fontSize=1;fontColor=#172e43;align=center;verticalAlign=middle;spacing=5;" value="" vertex="1">
+          <mxGeometry height="4" width="4" x="2043" y="548" as="geometry" />
+        </mxCell>
+        <mxCell id="WOf8Nnxk2o44vjPwtIvC-427" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;align=center;verticalAlign=middle;fillColor=#ffffff;strokeColor=none;fontFamily=Arial;fontSize=13;fontColor=#172e43;spacing=2;" value="B" vertex="1">
+          <mxGeometry height="22" width="56" x="2017" y="524" as="geometry" />
+        </mxCell>
+        <UserObject label="" tooltip="R03: Задаёт номер регистра назначения. Декодер преобразует номер в одно разрешение из 16." line_ids="R03" id="WOf8Nnxk2o44vjPwtIvC-428">
+          <mxCell edge="1" parent="1" source="WOf8Nnxk2o44vjPwtIvC-414" style="edgeStyle=none;noEdgeStyle=1;rounded=0;orthogonal=1;jettySize=auto;html=0;strokeColor=#287cb5;strokeWidth=1.25;endArrow=block;endFill=1;endSize=7;startArrow=none;exitX=0.5;exitY=0.5;exitDx=0;exitDy=0;entryX=0.2;entryY=0;entryDx=0;entryDy=0;jumpStyle=arc;jumpSize=6;dashed=1;dashPattern=6 4;" target="WOf8Nnxk2o44vjPwtIvC-410">
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points">
+                <mxPoint x="1892" y="165" />
+              </Array>
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <mxCell id="WOf8Nnxk2o44vjPwtIvC-429" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fillColor=#ffffff;strokeColor=none;fontFamily=Arial;fontSize=12.5;fontColor=#287cb5;spacing=2;" value="R03" vertex="1">
+          <mxGeometry height="22" width="44" x="1810" y="166" as="geometry" />
+        </mxCell>
+        <UserObject label="" tooltip="R04: Первый бит разрешает запись, второй ограничивает её младшим байтом Dn. Для An разрешён только полный 32-битный режим." line_ids="R04" id="WOf8Nnxk2o44vjPwtIvC-430">
+          <mxCell edge="1" parent="1" source="WOf8Nnxk2o44vjPwtIvC-416" style="edgeStyle=none;noEdgeStyle=1;rounded=0;orthogonal=1;jettySize=auto;html=0;strokeColor=#287cb5;strokeWidth=1.25;endArrow=block;endFill=1;endSize=7;startArrow=none;exitX=0.5;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;jumpStyle=arc;jumpSize=6;dashed=1;dashPattern=6 4;" target="WOf8Nnxk2o44vjPwtIvC-410">
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points">
+                <mxPoint x="2110" y="230" />
+              </Array>
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <mxCell id="WOf8Nnxk2o44vjPwtIvC-431" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fillColor=#ffffff;strokeColor=none;fontFamily=Arial;fontSize=12.5;fontColor=#287cb5;spacing=2;" value="R04" vertex="1">
+          <mxGeometry height="22" width="44" x="2090" y="240" as="geometry" />
+        </mxCell>
+        <UserObject label="" tooltip="R05: Одно и то же записываемое значение доступно всем регистрам. Фактически запоминает его только выбранный регистр." line_ids="R05" id="WOf8Nnxk2o44vjPwtIvC-432">
+          <mxCell edge="1" parent="1" source="WOf8Nnxk2o44vjPwtIvC-418" style="edgeStyle=none;noEdgeStyle=1;rounded=0;orthogonal=1;jettySize=auto;html=0;strokeColor=#172e43;strokeWidth=1.8;endArrow=block;endFill=1;endSize=7;startArrow=none;exitX=0.5;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;jumpStyle=arc;jumpSize=6;" target="WOf8Nnxk2o44vjPwtIvC-411">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="WOf8Nnxk2o44vjPwtIvC-433" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fillColor=#ffffff;strokeColor=none;fontFamily=Arial;fontSize=12.5;fontColor=#172e43;spacing=2;" value="R05" vertex="1">
+          <mxGeometry height="22" width="44" x="1690" y="360" as="geometry" />
+        </mxCell>
+        <UserObject label="" tooltip="R06: Для каждого регистра i и байтовой дорожки j выдаёт отдельный enable. При полной записи включены четыре дорожки, при .b — только младшая дорожка Dn." line_ids="R06" id="WOf8Nnxk2o44vjPwtIvC-434">
+          <mxCell edge="1" parent="1" source="WOf8Nnxk2o44vjPwtIvC-410" style="edgeStyle=none;noEdgeStyle=1;rounded=0;orthogonal=1;jettySize=auto;html=0;strokeColor=#287cb5;strokeWidth=1.25;endArrow=block;endFill=1;endSize=7;startArrow=none;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.55;entryY=0;entryDx=0;entryDy=0;jumpStyle=arc;jumpSize=6;dashed=1;dashPattern=6 4;" target="WOf8Nnxk2o44vjPwtIvC-411">
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points">
+                <mxPoint x="1955" y="295" />
+                <mxPoint x="1954.5" y="295" />
+              </Array>
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <mxCell id="WOf8Nnxk2o44vjPwtIvC-435" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fillColor=#ffffff;strokeColor=none;fontFamily=Arial;fontSize=12.5;fontColor=#287cb5;spacing=2;" value="R06  16×4" vertex="1">
+          <mxGeometry height="22" width="73.25" x="1965" y="279" as="geometry" />
+        </mxCell>
+        <UserObject label="" tooltip="R07: Подаёт выходы всех регистров первому мультиплексору. Это пучок из 16 отдельных 32-битных входов, а не короткое замыкание выходов." line_ids="R07" id="WOf8Nnxk2o44vjPwtIvC-436">
+          <mxCell edge="1" parent="1" source="WOf8Nnxk2o44vjPwtIvC-411" style="edgeStyle=none;noEdgeStyle=1;rounded=0;orthogonal=1;jettySize=auto;html=0;strokeColor=#172e43;strokeWidth=1.8;endArrow=block;endFill=1;endSize=7;startArrow=none;exitX=0.22;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;jumpStyle=arc;jumpSize=6;" target="WOf8Nnxk2o44vjPwtIvC-412">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="WOf8Nnxk2o44vjPwtIvC-437" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fillColor=#ffffff;strokeColor=none;fontFamily=Arial;fontSize=12.5;fontColor=#172e43;spacing=2;" value="R07  16×32" vertex="1">
+          <mxGeometry height="22" width="80.5" x="1750" y="413" as="geometry" />
+        </mxCell>
+        <UserObject label="" tooltip="R08: Тот же банк подключён ко второму независимому мультиплексору." line_ids="R08" id="WOf8Nnxk2o44vjPwtIvC-438">
+          <mxCell edge="1" parent="1" source="WOf8Nnxk2o44vjPwtIvC-411" style="edgeStyle=none;noEdgeStyle=1;rounded=0;orthogonal=1;jettySize=auto;html=0;strokeColor=#172e43;strokeWidth=1.8;endArrow=block;endFill=1;endSize=7;startArrow=none;exitX=0.78;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;jumpStyle=arc;jumpSize=6;" target="WOf8Nnxk2o44vjPwtIvC-413">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="WOf8Nnxk2o44vjPwtIvC-439" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fillColor=#ffffff;strokeColor=none;fontFamily=Arial;fontSize=12.5;fontColor=#172e43;spacing=2;" value="R08  16×32" vertex="1">
+          <mxGeometry height="22" width="80.5" x="1990" y="413" as="geometry" />
+        </mxCell>
+        <UserObject label="" tooltip="R01: Выбирает, какой из 16 регистров подключить к выходу A." line_ids="R01" id="WOf8Nnxk2o44vjPwtIvC-440">
+          <mxCell edge="1" parent="1" source="WOf8Nnxk2o44vjPwtIvC-420" style="edgeStyle=none;noEdgeStyle=1;rounded=0;orthogonal=1;jettySize=auto;html=0;strokeColor=#287cb5;strokeWidth=1.25;endArrow=block;endFill=1;endSize=7;startArrow=none;exitX=0.5;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;jumpStyle=arc;jumpSize=6;dashed=1;dashPattern=6 4;" target="WOf8Nnxk2o44vjPwtIvC-412">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="WOf8Nnxk2o44vjPwtIvC-441" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fillColor=#ffffff;strokeColor=none;fontFamily=Arial;fontSize=12.5;fontColor=#287cb5;spacing=2;" value="R01" vertex="1">
+          <mxGeometry height="22" width="44" x="1690" y="499" as="geometry" />
+        </mxCell>
+        <UserObject label="" tooltip="R02: Независимо выбирает регистр второго чтения." line_ids="R02" id="WOf8Nnxk2o44vjPwtIvC-442">
+          <mxCell edge="1" parent="1" source="WOf8Nnxk2o44vjPwtIvC-422" style="edgeStyle=none;noEdgeStyle=1;rounded=0;orthogonal=1;jettySize=auto;html=0;strokeColor=#287cb5;strokeWidth=1.25;endArrow=block;endFill=1;endSize=7;startArrow=none;exitX=0.5;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;jumpStyle=arc;jumpSize=6;dashed=1;dashPattern=6 4;" target="WOf8Nnxk2o44vjPwtIvC-413">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="WOf8Nnxk2o44vjPwtIvC-443" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fillColor=#ffffff;strokeColor=none;fontFamily=Arial;fontSize=12.5;fontColor=#287cb5;spacing=2;" value="R02" vertex="1">
+          <mxGeometry height="22" width="44" x="2140" y="499" as="geometry" />
+        </mxCell>
+        <UserObject label="" tooltip="R09: Выдаёт выбранное значение первого порта. Продолжается линией D01." line_ids="R09" id="WOf8Nnxk2o44vjPwtIvC-444">
+          <mxCell edge="1" parent="1" source="WOf8Nnxk2o44vjPwtIvC-412" style="edgeStyle=none;noEdgeStyle=1;rounded=0;orthogonal=1;jettySize=auto;html=0;strokeColor=#172e43;strokeWidth=1.8;endArrow=block;endFill=1;endSize=7;startArrow=none;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0.5;entryDx=0;entryDy=0;jumpStyle=arc;jumpSize=6;" target="WOf8Nnxk2o44vjPwtIvC-424">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="WOf8Nnxk2o44vjPwtIvC-445" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fillColor=#ffffff;strokeColor=none;fontFamily=Arial;fontSize=12.5;fontColor=#172e43;spacing=2;" value="R09" vertex="1">
+          <mxGeometry height="22" width="44" x="1840" y="526" as="geometry" />
+        </mxCell>
+        <UserObject label="" tooltip="R10: Выдаёт выбранное значение второго порта. Продолжается линией D05." line_ids="R10" id="WOf8Nnxk2o44vjPwtIvC-446">
+          <mxCell edge="1" parent="1" source="WOf8Nnxk2o44vjPwtIvC-413" style="edgeStyle=none;noEdgeStyle=1;rounded=0;orthogonal=1;jettySize=auto;html=0;strokeColor=#172e43;strokeWidth=1.8;endArrow=block;endFill=1;endSize=7;startArrow=none;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0.5;entryDx=0;entryDy=0;jumpStyle=arc;jumpSize=6;" target="WOf8Nnxk2o44vjPwtIvC-426">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="WOf8Nnxk2o44vjPwtIvC-447" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fillColor=#ffffff;strokeColor=none;fontFamily=Arial;fontSize=12.5;fontColor=#172e43;spacing=2;" value="R10" vertex="1">
+          <mxGeometry height="22" width="44" x="2060" y="526" as="geometry" />
+        </mxCell>
+        <mxCell id="WOf8Nnxk2o44vjPwtIvC-448" parent="1" style="shape=rect;rounded=0;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#8a9ba8;strokeWidth=1.5;fontFamily=Arial;fontSize=18;fontColor=#172e43;align=center;verticalAlign=middle;spacing=5;dashed=1;dashPattern=6 4;" value="" vertex="1">
+          <mxGeometry height="680" width="515" x="1680" y="605" as="geometry" />
+        </mxCell>
+        <mxCell id="WOf8Nnxk2o44vjPwtIvC-449" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fillColor=none;strokeColor=none;fontFamily=Arial;fontSize=20;fontColor=#172e43;spacing=2;fontStyle=1;" value="CU · горизонтальное управление" vertex="1">
+          <mxGeometry height="24" width="470" x="1700" y="608" as="geometry" />
+        </mxCell>
+        <mxCell id="WOf8Nnxk2o44vjPwtIvC-450" parent="1" style="shape=rect;rounded=0;whiteSpace=wrap;html=0;fillColor=#f6f8fa;strokeColor=#3e5364;strokeWidth=1.5;fontFamily=Arial;fontSize=18;fontColor=#172e43;align=center;verticalAlign=middle;spacing=5;" value="Instruction&#xa;decoder" vertex="1">
+          <mxGeometry height="80" width="200" x="1710" y="655" as="geometry" />
+        </mxCell>
+        <mxCell id="WOf8Nnxk2o44vjPwtIvC-451" parent="1" style="shape=trapezoid;rounded=0;whiteSpace=wrap;html=0;fillColor=#f6f8fa;strokeColor=#3e5364;strokeWidth=1.5;fontFamily=Arial;fontSize=15;fontColor=#172e43;align=center;verticalAlign=middle;spacing=5;" value="MUX_µPC&#xa;0: next / 1: entry" vertex="1">
+          <mxGeometry height="70" width="150" x="1970" y="655" as="geometry" />
+        </mxCell>
+        <mxCell id="WOf8Nnxk2o44vjPwtIvC-452" parent="1" style="shape=rect;rounded=0;whiteSpace=wrap;html=0;fillColor=#f6f8fa;strokeColor=#3e5364;strokeWidth=1.5;fontFamily=Arial;fontSize=17;fontColor=#172e43;align=center;verticalAlign=middle;spacing=5;" value="µPC · 10" vertex="1">
+          <mxGeometry height="60" width="110" x="1990" y="790" as="geometry" />
+        </mxCell>
+        <mxCell id="WOf8Nnxk2o44vjPwtIvC-453" parent="1" style="shape=rect;rounded=0;whiteSpace=wrap;html=0;fillColor=#f6f8fa;strokeColor=#3e5364;strokeWidth=1.5;fontFamily=Arial;fontSize=16;fontColor=#172e43;align=center;verticalAlign=middle;spacing=5;" value="Microcode ROM&#xa;1024 × 128" vertex="1">
+          <mxGeometry height="80" width="150" x="1970" y="910" as="geometry" />
+        </mxCell>
+        <mxCell id="WOf8Nnxk2o44vjPwtIvC-454" parent="1" style="shape=rect;rounded=0;whiteSpace=wrap;html=0;fillColor=#f6f8fa;strokeColor=#3e5364;strokeWidth=1.5;fontFamily=Arial;fontSize=17;fontColor=#172e43;align=center;verticalAlign=middle;spacing=5;" value="µI · 128&#xa;выход ROM" vertex="1">
+          <mxGeometry height="70" width="150" x="1970" y="1080" as="geometry" />
+        </mxCell>
+        <mxCell id="WOf8Nnxk2o44vjPwtIvC-455" parent="1" style="shape=rect;rounded=0;whiteSpace=wrap;html=0;fillColor=#f6f8fa;strokeColor=#3e5364;strokeWidth=1.5;fontFamily=Arial;fontSize=15;fontColor=#172e43;align=center;verticalAlign=middle;spacing=5;" value="SEL_REG&#xa;SRC / DST / BASE&#xa;INDEX / A7 / FIELD" vertex="1">
+          <mxGeometry height="110" width="200" x="1710" y="830" as="geometry" />
+        </mxCell>
+        <mxCell id="WOf8Nnxk2o44vjPwtIvC-456" parent="1" style="shape=rect;rounded=0;whiteSpace=wrap;html=0;fillColor=#f6f8fa;strokeColor=#3e5364;strokeWidth=1.5;fontFamily=Arial;fontSize=16;fontColor=#172e43;align=center;verticalAlign=middle;spacing=5;" value="Next Address&#xa;Generator&#xa;cond ? next1 : next0" vertex="1">
+          <mxGeometry height="110" width="210" x="1710" y="1040" as="geometry" />
+        </mxCell>
+        <mxCell id="WOf8Nnxk2o44vjPwtIvC-457" parent="1" style="shape=rect;rounded=0;whiteSpace=wrap;html=0;fillColor=#eef5fa;strokeColor=#3e5364;strokeWidth=1.5;fontFamily=Arial;fontSize=16;fontColor=#172e43;align=center;verticalAlign=middle;spacing=5;" value="µI.control → именованные сети S01…S27, S30/S31" vertex="1">
+          <mxGeometry height="55" width="420" x="1710" y="1205" as="geometry" />
+        </mxCell>
+        <UserObject label="" tooltip="C01: Позволяет распознать операцию, размеры и основные режимы адресации. Биты конкретного машинного кодирования здесь намеренно не назначены." line_ids="C01" id="WOf8Nnxk2o44vjPwtIvC-458">
+          <mxCell edge="1" parent="1" source="WOf8Nnxk2o44vjPwtIvC-298" style="edgeStyle=none;noEdgeStyle=1;rounded=0;orthogonal=1;jettySize=auto;html=0;strokeColor=#287cb5;strokeWidth=1.25;endArrow=block;endFill=1;endSize=7;startArrow=none;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.3;entryDx=0;entryDy=0;jumpStyle=arc;jumpSize=6;dashed=1;dashPattern=6 4;" target="WOf8Nnxk2o44vjPwtIvC-450">
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points">
+                <mxPoint x="1645" y="735" />
+                <mxPoint x="1645" y="679" />
+              </Array>
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <mxCell id="WOf8Nnxk2o44vjPwtIvC-459" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fillColor=#ffffff;strokeColor=none;fontFamily=Arial;fontSize=12.5;fontColor=#287cb5;spacing=2;" value="C01  IR [15:0]" vertex="1">
+          <mxGeometry height="22" width="109.5" x="1510" y="703" as="geometry" />
+        </mxCell>
+        <UserObject label="" tooltip="D34: Передаёт декодеру сохранённые признаки расширений: какой индексный регистр и как трактовать поле. Эти сведения используются после чтения расширения текущей команды.&#xa;&#xa;C02: Дополняет заголовок индексом и признаками расширений. Это не вычисленное значение адреса." line_ids="D34/C02" id="WOf8Nnxk2o44vjPwtIvC-460">
+          <mxCell edge="1" parent="1" source="WOf8Nnxk2o44vjPwtIvC-292" style="edgeStyle=none;noEdgeStyle=1;rounded=0;orthogonal=1;jettySize=auto;html=0;strokeColor=#287cb5;strokeWidth=1.25;endArrow=block;endFill=1;endSize=7;startArrow=none;exitX=1;exitY=0.35;exitDx=0;exitDy=0;entryX=0;entryY=0.75;entryDx=0;entryDy=0;jumpStyle=arc;jumpSize=6;dashed=1;dashPattern=6 4;" target="WOf8Nnxk2o44vjPwtIvC-450">
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points">
+                <mxPoint x="1640" y="258" />
+                <mxPoint x="1640" y="595" />
+                <mxPoint x="1670" y="595" />
+                <mxPoint x="1670" y="715" />
+              </Array>
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <mxCell id="WOf8Nnxk2o44vjPwtIvC-461" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fillColor=#ffffff;strokeColor=none;fontFamily=Arial;fontSize=12.5;fontColor=#287cb5;spacing=2;" value="D34/C02  meta" vertex="1">
+          <mxGeometry height="22" width="102.25" x="1630" y="550" as="geometry" />
+        </mxCell>
+        <UserObject label="" tooltip="C03: Подаёт номера SRC, DST, BASE, INDEX и регистра поля команды. SEL_REG выбирает из них адреса портов RF." line_ids="C03" id="WOf8Nnxk2o44vjPwtIvC-462">
+          <mxCell edge="1" parent="1" source="WOf8Nnxk2o44vjPwtIvC-450" style="edgeStyle=none;noEdgeStyle=1;rounded=0;orthogonal=1;jettySize=auto;html=0;strokeColor=#287cb5;strokeWidth=1.25;endArrow=block;endFill=1;endSize=7;startArrow=none;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;jumpStyle=arc;jumpSize=6;dashed=1;dashPattern=6 4;" target="WOf8Nnxk2o44vjPwtIvC-455">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="WOf8Nnxk2o44vjPwtIvC-463" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fillColor=#ffffff;strokeColor=none;fontFamily=Arial;fontSize=12.5;fontColor=#287cb5;spacing=2;" value="C03  поля" vertex="1">
+          <mxGeometry height="22" width="73.25" x="1815" y="772" as="geometry" />
+        </mxCell>
+        <UserObject label="" tooltip="C04: Три поля по 3 бита выбирают, откуда брать номер для RF.A, RF.B и записи RF." line_ids="C04" id="WOf8Nnxk2o44vjPwtIvC-464">
+          <mxCell edge="1" parent="1" source="WOf8Nnxk2o44vjPwtIvC-454" style="edgeStyle=none;noEdgeStyle=1;rounded=0;orthogonal=1;jettySize=auto;html=0;strokeColor=#287cb5;strokeWidth=1.25;endArrow=block;endFill=1;endSize=7;startArrow=none;exitX=0;exitY=0.4;exitDx=0;exitDy=0;entryX=1;entryY=0.45;entryDx=0;entryDy=0;jumpStyle=arc;jumpSize=6;dashed=1;dashPattern=6 4;" target="WOf8Nnxk2o44vjPwtIvC-455">
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points">
+                <mxPoint x="1940" y="1108" />
+                <mxPoint x="1940" y="879.5" />
+              </Array>
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <mxCell id="WOf8Nnxk2o44vjPwtIvC-465" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fillColor=#ffffff;strokeColor=none;fontFamily=Arial;fontSize=12.5;fontColor=#287cb5;spacing=2;" value="C04  3 × 3" vertex="1">
+          <mxGeometry height="22" width="80.5" x="1938" y="1045" as="geometry" />
+        </mxCell>
+        <UserObject label="" tooltip="C05: Передаёт три готовых номера по 4 бита. Это управляющие адреса регистров, а не значения D0/D1." line_ids="C05" id="WOf8Nnxk2o44vjPwtIvC-466">
+          <mxCell edge="1" parent="1" source="WOf8Nnxk2o44vjPwtIvC-455" style="edgeStyle=none;noEdgeStyle=1;rounded=0;orthogonal=1;jettySize=auto;html=0;strokeColor=#287cb5;strokeWidth=1.25;endArrow=block;endFill=1;endSize=7;startArrow=none;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.875;entryY=0;entryDx=0;entryDy=0;jumpStyle=arc;jumpSize=6;dashed=1;dashPattern=6 4;" target="WOf8Nnxk2o44vjPwtIvC-283">
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points">
+                <mxPoint x="1660" y="885" />
+                <mxPoint x="1660" y="120" />
+                <mxPoint x="1000" y="120" />
+              </Array>
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <mxCell id="WOf8Nnxk2o44vjPwtIvC-467" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fillColor=#ffffff;strokeColor=none;fontFamily=Arial;fontSize=12.5;fontColor=#287cb5;spacing=2;" value="C05  ra / rb / rd: 3 × 4" vertex="1">
+          <mxGeometry height="22" width="182" x="1120" y="122" as="geometry" />
+        </mxCell>
+        <UserObject label="" tooltip="C06: Указывает адрес начала микропрограммы распознанной команды. Это адрес в управляющей ROM, не в RAM программы." line_ids="C06" id="WOf8Nnxk2o44vjPwtIvC-468">
+          <mxCell edge="1" parent="1" source="WOf8Nnxk2o44vjPwtIvC-450" style="edgeStyle=none;noEdgeStyle=1;rounded=0;orthogonal=1;jettySize=auto;html=0;strokeColor=#a45b22;strokeWidth=1.8;endArrow=block;endFill=1;endSize=7;startArrow=none;exitX=1;exitY=0.3;exitDx=0;exitDy=0;entryX=0;entryY=0.3;entryDx=0;entryDy=0;jumpStyle=arc;jumpSize=6;" target="WOf8Nnxk2o44vjPwtIvC-451">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="WOf8Nnxk2o44vjPwtIvC-469" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fillColor=#ffffff;strokeColor=none;fontFamily=Arial;fontSize=12.5;fontColor=#a45b22;spacing=2;" value="C06  entry" vertex="1">
+          <mxGeometry height="22" width="80.5" x="1915" y="649" as="geometry" />
+        </mxCell>
+        <UserObject label="" tooltip="C07: Даёт адрес следующего микрошагa по условию и полям µI." line_ids="C07" id="WOf8Nnxk2o44vjPwtIvC-470">
+          <mxCell edge="1" parent="1" source="WOf8Nnxk2o44vjPwtIvC-456" style="edgeStyle=none;noEdgeStyle=1;rounded=0;orthogonal=1;jettySize=auto;html=0;strokeColor=#a45b22;strokeWidth=1.8;endArrow=block;endFill=1;endSize=7;startArrow=none;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0;entryY=0.75;entryDx=0;entryDy=0;jumpStyle=arc;jumpSize=6;" target="WOf8Nnxk2o44vjPwtIvC-451">
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points">
+                <mxPoint x="1815" y="1010" />
+                <mxPoint x="1930" y="1010" />
+                <mxPoint x="1930" y="785" />
+                <mxPoint x="1945" y="785" />
+                <mxPoint x="1945" y="707.5" />
+              </Array>
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <mxCell id="WOf8Nnxk2o44vjPwtIvC-471" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fillColor=#ffffff;strokeColor=none;fontFamily=Arial;fontSize=12.5;fontColor=#a45b22;spacing=2;" value="C07  next" vertex="1">
+          <mxGeometry height="22" width="73.25" x="1828" y="794" as="geometry" />
+        </mxCell>
+        <UserObject label="" tooltip="C08: Выбирает адрес от декодера либо от генератора следующего адреса. µPC запоминает его на фронте." line_ids="C08" id="WOf8Nnxk2o44vjPwtIvC-472">
+          <mxCell edge="1" parent="1" source="WOf8Nnxk2o44vjPwtIvC-451" style="edgeStyle=none;noEdgeStyle=1;rounded=0;orthogonal=1;jettySize=auto;html=0;strokeColor=#a45b22;strokeWidth=1.8;endArrow=block;endFill=1;endSize=7;startArrow=none;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;jumpStyle=arc;jumpSize=6;" target="WOf8Nnxk2o44vjPwtIvC-452">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="WOf8Nnxk2o44vjPwtIvC-473" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fillColor=#ffffff;strokeColor=none;fontFamily=Arial;fontSize=12.5;fontColor=#a45b22;spacing=2;" value="C08  µaddr" vertex="1">
+          <mxGeometry height="22" width="80.5" x="2050" y="751" as="geometry" />
+        </mxCell>
+        <UserObject label="" tooltip="C09: Адресует одну из 1024 строк управляющей памяти. Ёмкость — выбранный пример реализации." line_ids="C09" id="WOf8Nnxk2o44vjPwtIvC-474">
+          <mxCell edge="1" parent="1" source="WOf8Nnxk2o44vjPwtIvC-452" style="edgeStyle=none;noEdgeStyle=1;rounded=0;orthogonal=1;jettySize=auto;html=0;strokeColor=#a45b22;strokeWidth=1.8;endArrow=block;endFill=1;endSize=7;startArrow=none;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;jumpStyle=arc;jumpSize=6;" target="WOf8Nnxk2o44vjPwtIvC-453">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="WOf8Nnxk2o44vjPwtIvC-475" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fillColor=#ffffff;strokeColor=none;fontFamily=Arial;fontSize=12.5;fontColor=#a45b22;spacing=2;" value="C09  10" vertex="1">
+          <mxGeometry height="22" width="58.75" x="2053" y="871" as="geometry" />
+        </mxCell>
+        <UserObject label="" tooltip="C10: Выдаёт текущую горизонтальную микрокоманду. µI здесь — комбинационный выход ROM, а НЕ ещё один тактируемый регистр." line_ids="C10" id="WOf8Nnxk2o44vjPwtIvC-476">
+          <mxCell edge="1" parent="1" source="WOf8Nnxk2o44vjPwtIvC-453" style="edgeStyle=none;noEdgeStyle=1;rounded=0;orthogonal=1;jettySize=auto;html=0;strokeColor=#287cb5;strokeWidth=1.25;endArrow=block;endFill=1;endSize=7;startArrow=none;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;jumpStyle=arc;jumpSize=6;dashed=1;dashPattern=6 4;" target="WOf8Nnxk2o44vjPwtIvC-454">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="WOf8Nnxk2o44vjPwtIvC-477" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fillColor=#ffffff;strokeColor=none;fontFamily=Arial;fontSize=12.5;fontColor=#287cb5;spacing=2;" value="C10  128" vertex="1">
+          <mxGeometry height="22" width="66" x="2053" y="1022" as="geometry" />
+        </mxCell>
+        <UserObject label="" tooltip="C11: Два адреса по 10 бит и условие 4 бита. Генератор выбирает next1 при истинном условии, иначе next0." line_ids="C11" id="WOf8Nnxk2o44vjPwtIvC-478">
+          <mxCell edge="1" parent="1" source="WOf8Nnxk2o44vjPwtIvC-454" style="edgeStyle=none;noEdgeStyle=1;rounded=0;orthogonal=1;jettySize=auto;html=0;strokeColor=#287cb5;strokeWidth=1.25;endArrow=block;endFill=1;endSize=7;startArrow=none;exitX=0;exitY=0.8;exitDx=0;exitDy=0;entryX=1;entryY=0.85;entryDx=0;entryDy=0;jumpStyle=arc;jumpSize=6;dashed=1;dashPattern=6 4;" target="WOf8Nnxk2o44vjPwtIvC-456">
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points">
+                <mxPoint x="1940" y="1136" />
+                <mxPoint x="1940" y="1133.5" />
+              </Array>
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <mxCell id="WOf8Nnxk2o44vjPwtIvC-479" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fillColor=#ffffff;strokeColor=none;fontFamily=Arial;fontSize=12.5;fontColor=#287cb5;spacing=2;" value="C11  cond + next0/1" vertex="1">
+          <mxGeometry height="22" width="145.75" x="1740" y="1162" as="geometry" />
+        </mxCell>
+        <UserObject label="" tooltip="D14: Возвращает сохранённые флаги в устройство управления. Это обратная связь: результат прошлого действия влияет на следующий микрошаг.&#xa;&#xa;C12: Подаёт сохранённые NZVC для проверки ветвления. Сам генератор не выполняет вычитание." line_ids="D14/C12" id="WOf8Nnxk2o44vjPwtIvC-480">
+          <mxCell edge="1" parent="1" source="WOf8Nnxk2o44vjPwtIvC-296" style="edgeStyle=none;noEdgeStyle=1;rounded=0;orthogonal=1;jettySize=auto;html=0;strokeColor=#287cb5;strokeWidth=1.25;endArrow=block;endFill=1;endSize=7;startArrow=none;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.3;entryDx=0;entryDy=0;jumpStyle=arc;jumpSize=6;dashed=1;dashPattern=6 4;" target="WOf8Nnxk2o44vjPwtIvC-456">
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points">
+                <mxPoint x="1630" y="830" />
+                <mxPoint x="1630" y="1073" />
+              </Array>
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <mxCell id="WOf8Nnxk2o44vjPwtIvC-481" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fillColor=#ffffff;strokeColor=none;fontFamily=Arial;fontSize=12.5;fontColor=#287cb5;spacing=2;" value="D14/C12  NZVC [3:0]" vertex="1">
+          <mxGeometry height="22" width="145.75" x="1450" y="985" as="geometry" />
+        </mxCell>
+        <UserObject label="" tooltip="D15: Сообщает об ошибке текущей операции. Для деления на ноль выбирается микроветка TRAP; она запрещает запись ошибочного результата.&#xa;&#xa;C13: Позволяет сначала проверить ошибку, а лишь затем переходить к микрошагу записи результата." line_ids="D15/C13" id="WOf8Nnxk2o44vjPwtIvC-482">
+          <mxCell edge="1" parent="1" source="WOf8Nnxk2o44vjPwtIvC-295" style="edgeStyle=none;noEdgeStyle=1;rounded=0;orthogonal=1;jettySize=auto;html=0;strokeColor=#287cb5;strokeWidth=1.25;endArrow=block;endFill=1;endSize=7;startArrow=none;exitX=1;exitY=0.8;exitDx=0;exitDy=0;entryX=0;entryY=0.75;entryDx=0;entryDy=0;jumpStyle=arc;jumpSize=6;dashed=1;dashPattern=6 4;" target="WOf8Nnxk2o44vjPwtIvC-456">
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points">
+                <mxPoint x="1145" y="848" />
+                <mxPoint x="1145" y="920" />
+                <mxPoint x="1625" y="920" />
+                <mxPoint x="1625" y="1122.5" />
+              </Array>
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <mxCell id="WOf8Nnxk2o44vjPwtIvC-483" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fillColor=#ffffff;strokeColor=none;fontFamily=Arial;fontSize=12.5;fontColor=#287cb5;spacing=2;" value="D15/C13  fault" vertex="1">
+          <mxGeometry height="22" width="109.5" x="1475" y="927" as="geometry" />
+        </mxCell>
+        <UserObject label="" tooltip="C14: Разводит поля управления по мультиплексорам и разрешениям записи. Поля S05–S07 дополнительно раскрыты C04; S30/S31 выбирают временные ячейки." line_ids="C14" id="WOf8Nnxk2o44vjPwtIvC-484">
+          <mxCell edge="1" parent="1" source="WOf8Nnxk2o44vjPwtIvC-454" style="edgeStyle=none;noEdgeStyle=1;rounded=0;orthogonal=1;jettySize=auto;html=0;strokeColor=#287cb5;strokeWidth=1.25;endArrow=block;endFill=1;endSize=7;startArrow=none;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.8;entryY=0;entryDx=0;entryDy=0;jumpStyle=arc;jumpSize=6;dashed=1;dashPattern=6 4;" target="WOf8Nnxk2o44vjPwtIvC-457">
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points">
+                <mxPoint x="2045" y="1188" />
+                <mxPoint x="2046" y="1188" />
+              </Array>
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <mxCell id="WOf8Nnxk2o44vjPwtIvC-485" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fillColor=#ffffff;strokeColor=none;fontFamily=Arial;fontSize=12.5;fontColor=#287cb5;spacing=2;" value="C14  46 бит" vertex="1">
+          <mxGeometry height="22" width="87.75" x="2048" y="1170" as="geometry" />
+        </mxCell>
+        <mxCell id="WOf8Nnxk2o44vjPwtIvC-486" parent="1" style="shape=rect;rounded=0;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=none;strokeWidth=1.5;fontFamily=Arial;fontSize=1;fontColor=#172e43;align=center;verticalAlign=middle;spacing=5;" value="" vertex="1">
+          <mxGeometry height="2" width="2" x="554" y="579" as="geometry" />
+        </mxCell>
+        <UserObject label="" tooltip="S01: Выбирает источник левого входа АЛУ." line_ids="S01" id="WOf8Nnxk2o44vjPwtIvC-487">
+          <mxCell edge="1" parent="1" source="WOf8Nnxk2o44vjPwtIvC-486" style="edgeStyle=none;noEdgeStyle=1;rounded=0;orthogonal=1;jettySize=auto;html=0;strokeColor=#287cb5;strokeWidth=1.25;endArrow=block;endFill=1;endSize=7;startArrow=none;exitX=0.5;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;jumpStyle=arc;jumpSize=6;dashed=1;dashPattern=6 4;" target="WOf8Nnxk2o44vjPwtIvC-289">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="WOf8Nnxk2o44vjPwtIvC-488" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fillColor=#ffffff;strokeColor=none;fontFamily=Arial;fontSize=12;fontColor=#287cb5;spacing=2;" value="S01  sel_l[1:0]" vertex="1">
+          <mxGeometry height="22" width="175" x="400" y="620" as="geometry" />
+        </mxCell>
+        <mxCell id="WOf8Nnxk2o44vjPwtIvC-489" parent="1" style="shape=rect;rounded=0;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=none;strokeWidth=1.5;fontFamily=Arial;fontSize=1;fontColor=#172e43;align=center;verticalAlign=middle;spacing=5;" value="" vertex="1">
+          <mxGeometry height="2" width="2" x="1199" y="649" as="geometry" />
+        </mxCell>
+        <UserObject label="" tooltip="S02: Выбирает источник правого входа АЛУ." line_ids="S02" id="WOf8Nnxk2o44vjPwtIvC-490">
+          <mxCell edge="1" parent="1" source="WOf8Nnxk2o44vjPwtIvC-489" style="edgeStyle=none;noEdgeStyle=1;rounded=0;orthogonal=1;jettySize=auto;html=0;strokeColor=#287cb5;strokeWidth=1.25;endArrow=block;endFill=1;endSize=7;startArrow=none;exitX=0.5;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.65;entryDx=0;entryDy=0;jumpStyle=arc;jumpSize=6;dashed=1;dashPattern=6 4;" target="WOf8Nnxk2o44vjPwtIvC-290">
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points">
+                <mxPoint x="1170" y="650" />
+              </Array>
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <mxCell id="WOf8Nnxk2o44vjPwtIvC-491" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fillColor=#ffffff;strokeColor=none;fontFamily=Arial;fontSize=12;fontColor=#287cb5;spacing=2;" value="S02  sel_r[1:0]" vertex="1">
+          <mxGeometry height="22" width="150" x="1180" y="626" as="geometry" />
+        </mxCell>
+        <mxCell id="WOf8Nnxk2o44vjPwtIvC-492" parent="1" style="shape=rect;rounded=0;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=none;strokeWidth=1.5;fontFamily=Arial;fontSize=1;fontColor=#172e43;align=center;verticalAlign=middle;spacing=5;" value="" vertex="1">
+          <mxGeometry height="2" width="2" x="649" y="734" as="geometry" />
+        </mxCell>
+        <UserObject label="" tooltip="S03: Задаёт действие над входами. Коды 0…13 идут в указанном порядке, 14/15 запрещены.&#xa;&#xa;S04: Задаёт разрядность операции, нормализации и кандидатов флагов. Адреса всегда считаются в 32 битах." line_ids="S03/S04" id="WOf8Nnxk2o44vjPwtIvC-493">
+          <mxCell edge="1" parent="1" source="WOf8Nnxk2o44vjPwtIvC-492" style="edgeStyle=none;noEdgeStyle=1;rounded=0;orthogonal=1;jettySize=auto;html=0;strokeColor=#287cb5;strokeWidth=1.25;endArrow=block;endFill=1;endSize=7;startArrow=none;exitX=0.5;exitY=0.5;exitDx=0;exitDy=0;entryX=0.18;entryY=0;entryDx=0;entryDy=0;jumpStyle=arc;jumpSize=6;dashed=1;dashPattern=6 4;" target="WOf8Nnxk2o44vjPwtIvC-295">
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points">
+                <mxPoint x="768.4" y="735" />
+              </Array>
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <mxCell id="WOf8Nnxk2o44vjPwtIvC-494" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fillColor=#ffffff;strokeColor=none;fontFamily=Arial;fontSize=12;fontColor=#287cb5;spacing=2;" value="S03/S04  alu_op[3:0] / size" vertex="1">
+          <mxGeometry height="22" width="185" x="595" y="703" as="geometry" />
+        </mxCell>
+        <mxCell id="WOf8Nnxk2o44vjPwtIvC-495" parent="1" style="shape=rect;rounded=0;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=none;strokeWidth=1.5;fontFamily=Arial;fontSize=1;fontColor=#172e43;align=center;verticalAlign=middle;spacing=5;" value="" vertex="1">
+          <mxGeometry height="2" width="2" x="599" y="192" as="geometry" />
+        </mxCell>
+        <UserObject label="" tooltip="S08: Разрешает запись одного регистра на фронте. Наличие числа на BUS само по себе запись не включает.&#xa;&#xa;S09: Сохраняет старшие 24 бита Dn при .b. Для An ставится 0." line_ids="S08/S09" id="WOf8Nnxk2o44vjPwtIvC-496">
+          <mxCell edge="1" parent="1" source="WOf8Nnxk2o44vjPwtIvC-495" style="edgeStyle=none;noEdgeStyle=1;rounded=0;orthogonal=1;jettySize=auto;html=0;strokeColor=#287cb5;strokeWidth=1.25;endArrow=block;endFill=1;endSize=7;startArrow=none;exitX=0.5;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.22;entryDx=0;entryDy=0;jumpStyle=arc;jumpSize=6;dashed=1;dashPattern=6 4;" target="WOf8Nnxk2o44vjPwtIvC-283">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="WOf8Nnxk2o44vjPwtIvC-497" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fillColor=#ffffff;strokeColor=none;fontFamily=Arial;fontSize=12;fontColor=#287cb5;spacing=2;" value="S08/S09  rf_we / byte" vertex="1">
+          <mxGeometry height="22" width="210" x="400" y="161" as="geometry" />
+        </mxCell>
+        <mxCell id="WOf8Nnxk2o44vjPwtIvC-498" parent="1" style="shape=rect;rounded=0;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=none;strokeWidth=1.5;fontFamily=Arial;fontSize=1;fontColor=#172e43;align=center;verticalAlign=middle;spacing=5;" value="" vertex="1">
+          <mxGeometry height="2" width="2" x="439" y="479" as="geometry" />
+        </mxCell>
+        <UserObject label="" tooltip="S10: Сохраняет промежуточное число в выбранной ячейке T0…T3 на фронте.&#xa;&#xa;S30: Выбирает одну из четырёх временных ячеек для выхода D03. Чтение не уничтожает значение.&#xa;&#xa;S31: Выбирает одну временную ячейку для записи BUS. Запись произойдёт только при latch_tmp=1." line_ids="S10/S30/S31" id="WOf8Nnxk2o44vjPwtIvC-499">
+          <mxCell edge="1" parent="1" source="WOf8Nnxk2o44vjPwtIvC-498" style="edgeStyle=none;noEdgeStyle=1;rounded=0;orthogonal=1;jettySize=auto;html=0;strokeColor=#287cb5;strokeWidth=1.25;endArrow=block;endFill=1;endSize=7;startArrow=none;exitX=0.5;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;jumpStyle=arc;jumpSize=6;dashed=1;dashPattern=6 4;" target="WOf8Nnxk2o44vjPwtIvC-287">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="WOf8Nnxk2o44vjPwtIvC-500" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fillColor=#ffffff;strokeColor=none;fontFamily=Arial;fontSize=12;fontColor=#287cb5;spacing=2;" value="S10/S30/S31  latch_tmp / tmp_r,w" vertex="1">
+          <mxGeometry height="22" width="205" x="350" y="438" as="geometry" />
+        </mxCell>
+        <mxCell id="WOf8Nnxk2o44vjPwtIvC-501" parent="1" style="shape=rect;rounded=0;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=none;strokeWidth=1.5;fontFamily=Arial;fontSize=1;fontColor=#172e43;align=center;verticalAlign=middle;spacing=5;" value="" vertex="1">
+          <mxGeometry height="2" width="2" x="84" y="354" as="geometry" />
+        </mxCell>
+        <UserObject label="" tooltip="S11: Выбирает последовательный либо загружаемый PC." line_ids="S11" id="WOf8Nnxk2o44vjPwtIvC-502">
+          <mxCell edge="1" parent="1" source="WOf8Nnxk2o44vjPwtIvC-501" style="edgeStyle=none;noEdgeStyle=1;rounded=0;orthogonal=1;jettySize=auto;html=0;strokeColor=#287cb5;strokeWidth=1.25;endArrow=block;endFill=1;endSize=7;startArrow=none;exitX=0.5;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;jumpStyle=arc;jumpSize=6;dashed=1;dashPattern=6 4;" target="WOf8Nnxk2o44vjPwtIvC-285">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="WOf8Nnxk2o44vjPwtIvC-503" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fillColor=#ffffff;strokeColor=none;fontFamily=Arial;fontSize=12;fontColor=#287cb5;spacing=2;" value="S11  sel_pc" vertex="1">
+          <mxGeometry height="22" width="95" x="20" y="304" as="geometry" />
+        </mxCell>
+        <mxCell id="WOf8Nnxk2o44vjPwtIvC-504" parent="1" style="shape=rect;rounded=0;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=none;strokeWidth=1.5;fontFamily=Arial;fontSize=1;fontColor=#172e43;align=center;verticalAlign=middle;spacing=5;" value="" vertex="1">
+          <mxGeometry height="2" width="2" x="94" y="485" as="geometry" />
+        </mxCell>
+        <UserObject label="" tooltip="S12: Разрешает изменение PC. Это отдельное действие от выбора источника." line_ids="S12" id="WOf8Nnxk2o44vjPwtIvC-505">
+          <mxCell edge="1" parent="1" source="WOf8Nnxk2o44vjPwtIvC-504" style="edgeStyle=none;noEdgeStyle=1;rounded=0;orthogonal=1;jettySize=auto;html=0;strokeColor=#287cb5;strokeWidth=1.25;endArrow=block;endFill=1;endSize=7;startArrow=none;exitX=0.5;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.8;entryDx=0;entryDy=0;jumpStyle=arc;jumpSize=6;dashed=1;dashPattern=6 4;" target="WOf8Nnxk2o44vjPwtIvC-286">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="WOf8Nnxk2o44vjPwtIvC-506" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fillColor=#ffffff;strokeColor=none;fontFamily=Arial;fontSize=12;fontColor=#287cb5;spacing=2;" value="S12  latch_pc" vertex="1">
+          <mxGeometry height="22" width="145" x="10" y="503" as="geometry" />
+        </mxCell>
+        <mxCell id="WOf8Nnxk2o44vjPwtIvC-507" parent="1" style="shape=rect;rounded=0;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=none;strokeWidth=1.5;fontFamily=Arial;fontSize=1;fontColor=#172e43;align=center;verticalAlign=middle;spacing=5;" value="" vertex="1">
+          <mxGeometry height="2" width="2" x="1244" y="339" as="geometry" />
+        </mxCell>
+        <UserObject label="" tooltip="S13: Задаёт шаг PC+K и константу D08. Общий выбор допустим: при несовместимых шагах используются разные микротакты." line_ids="S13" id="WOf8Nnxk2o44vjPwtIvC-508">
+          <mxCell edge="1" parent="1" source="WOf8Nnxk2o44vjPwtIvC-507" style="edgeStyle=none;noEdgeStyle=1;rounded=0;orthogonal=1;jettySize=auto;html=0;strokeColor=#287cb5;strokeWidth=1.25;endArrow=block;endFill=1;endSize=7;startArrow=none;exitX=0.5;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;jumpStyle=arc;jumpSize=6;dashed=1;dashPattern=6 4;" target="WOf8Nnxk2o44vjPwtIvC-291">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="WOf8Nnxk2o44vjPwtIvC-509" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fillColor=#ffffff;strokeColor=none;fontFamily=Arial;fontSize=12;fontColor=#287cb5;spacing=2;" value="S13  sel_inc[1:0]" vertex="1">
+          <mxGeometry height="22" width="160" x="1160" y="307" as="geometry" />
+        </mxCell>
+        <mxCell id="WOf8Nnxk2o44vjPwtIvC-510" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fillColor=none;strokeColor=none;fontFamily=Arial;fontSize=12;fontColor=#287cb5;spacing=2;" value="S13  sel_inc (тот же K)" vertex="1">
+          <mxGeometry height="26" width="230" x="85" y="181" as="geometry" />
+        </mxCell>
+        <mxCell id="WOf8Nnxk2o44vjPwtIvC-511" parent="1" style="shape=rect;rounded=0;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=none;strokeWidth=1.5;fontFamily=Arial;fontSize=1;fontColor=#172e43;align=center;verticalAlign=middle;spacing=5;" value="" vertex="1">
+          <mxGeometry height="2" width="2" x="464" y="1134" as="geometry" />
+        </mxCell>
+        <UserObject label="" tooltip="S14: Выбирает адрес программы либо вычисленный адрес данных." line_ids="S14" id="WOf8Nnxk2o44vjPwtIvC-512">
+          <mxCell edge="1" parent="1" source="WOf8Nnxk2o44vjPwtIvC-511" style="edgeStyle=none;noEdgeStyle=1;rounded=0;orthogonal=1;jettySize=auto;html=0;strokeColor=#287cb5;strokeWidth=1.25;endArrow=block;endFill=1;endSize=7;startArrow=none;exitX=0.5;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;jumpStyle=arc;jumpSize=6;dashed=1;dashPattern=6 4;" target="WOf8Nnxk2o44vjPwtIvC-299">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="WOf8Nnxk2o44vjPwtIvC-513" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fillColor=#ffffff;strokeColor=none;fontFamily=Arial;fontSize=12;fontColor=#287cb5;spacing=2;" value="S14  sel_addr" vertex="1">
+          <mxGeometry height="22" width="155" x="330" y="1115" as="geometry" />
+        </mxCell>
+        <mxCell id="WOf8Nnxk2o44vjPwtIvC-514" parent="1" style="shape=rect;rounded=0;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=none;strokeWidth=1.5;fontFamily=Arial;fontSize=1;fontColor=#172e43;align=center;verticalAlign=middle;spacing=5;" value="" vertex="1">
+          <mxGeometry height="2" width="2" x="464" y="1264" as="geometry" />
+        </mxCell>
+        <UserObject label="" tooltip="S15: Фиксирует адрес перед обращением к памяти." line_ids="S15" id="WOf8Nnxk2o44vjPwtIvC-515">
+          <mxCell edge="1" parent="1" source="WOf8Nnxk2o44vjPwtIvC-514" style="edgeStyle=none;noEdgeStyle=1;rounded=0;orthogonal=1;jettySize=auto;html=0;strokeColor=#287cb5;strokeWidth=1.25;endArrow=block;endFill=1;endSize=7;startArrow=none;exitX=0.5;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;jumpStyle=arc;jumpSize=6;dashed=1;dashPattern=6 4;" target="WOf8Nnxk2o44vjPwtIvC-300">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="WOf8Nnxk2o44vjPwtIvC-516" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fillColor=#ffffff;strokeColor=none;fontFamily=Arial;fontSize=12;fontColor=#287cb5;spacing=2;" value="S15  latch_mar" vertex="1">
+          <mxGeometry height="22" width="160" x="320" y="1240" as="geometry" />
+        </mxCell>
+        <mxCell id="WOf8Nnxk2o44vjPwtIvC-517" parent="1" style="shape=rect;rounded=0;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=none;strokeWidth=1.5;fontFamily=Arial;fontSize=1;fontColor=#172e43;align=center;verticalAlign=middle;spacing=5;" value="" vertex="1">
+          <mxGeometry height="2" width="2" x="1329" y="601" as="geometry" />
+        </mxCell>
+        <UserObject label="" tooltip="S16: Выбирает подготовку записи либо приём прочитанного значения." line_ids="S16" id="WOf8Nnxk2o44vjPwtIvC-518">
+          <mxCell edge="1" parent="1" source="WOf8Nnxk2o44vjPwtIvC-517" style="edgeStyle=none;noEdgeStyle=1;rounded=0;orthogonal=1;jettySize=auto;html=0;strokeColor=#287cb5;strokeWidth=1.25;endArrow=block;endFill=1;endSize=7;startArrow=none;exitX=0.5;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.8;entryDx=0;entryDy=0;jumpStyle=arc;jumpSize=6;dashed=1;dashPattern=6 4;" target="WOf8Nnxk2o44vjPwtIvC-294">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="WOf8Nnxk2o44vjPwtIvC-519" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fillColor=#ffffff;strokeColor=none;fontFamily=Arial;fontSize=12;fontColor=#287cb5;spacing=2;" value="S16  sel_mdr" vertex="1">
+          <mxGeometry height="22" width="160" x="1170" y="594" as="geometry" />
+        </mxCell>
+        <mxCell id="WOf8Nnxk2o44vjPwtIvC-520" parent="1" style="shape=rect;rounded=0;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=none;strokeWidth=1.5;fontFamily=Arial;fontSize=1;fontColor=#172e43;align=center;verticalAlign=middle;spacing=5;" value="" vertex="1">
+          <mxGeometry height="2" width="2" x="1329" y="465" as="geometry" />
+        </mxCell>
+        <UserObject label="" tooltip="S17: Фиксирует данные на фронте." line_ids="S17" id="WOf8Nnxk2o44vjPwtIvC-521">
+          <mxCell edge="1" parent="1" source="WOf8Nnxk2o44vjPwtIvC-520" style="edgeStyle=none;noEdgeStyle=1;rounded=0;orthogonal=1;jettySize=auto;html=0;strokeColor=#287cb5;strokeWidth=1.25;endArrow=block;endFill=1;endSize=7;startArrow=none;exitX=0.5;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.8;entryDx=0;entryDy=0;jumpStyle=arc;jumpSize=6;dashed=1;dashPattern=6 4;" target="WOf8Nnxk2o44vjPwtIvC-293">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="WOf8Nnxk2o44vjPwtIvC-522" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fillColor=#ffffff;strokeColor=none;fontFamily=Arial;fontSize=12;fontColor=#287cb5;spacing=2;" value="S17  latch_mdr" vertex="1">
+          <mxGeometry height="22" width="160" x="1327" y="486" as="geometry" />
+        </mxCell>
+        <mxCell id="WOf8Nnxk2o44vjPwtIvC-523" parent="1" style="shape=rect;rounded=0;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=none;strokeWidth=1.5;fontFamily=Arial;fontSize=1;fontColor=#172e43;align=center;verticalAlign=middle;spacing=5;" value="" vertex="1">
+          <mxGeometry height="2" width="2" x="1319" y="751.5" as="geometry" />
+        </mxCell>
+        <UserObject label="" tooltip="S18: Фиксирует заголовок команды. Не включается при чтении обычного операнда." line_ids="S18" id="WOf8Nnxk2o44vjPwtIvC-524">
+          <mxCell edge="1" parent="1" source="WOf8Nnxk2o44vjPwtIvC-523" style="edgeStyle=none;noEdgeStyle=1;rounded=0;orthogonal=1;jettySize=auto;html=0;strokeColor=#287cb5;strokeWidth=1.25;endArrow=block;endFill=1;endSize=7;startArrow=none;exitX=0.5;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.75;entryDx=0;entryDy=0;jumpStyle=arc;jumpSize=6;dashed=1;dashPattern=6 4;" target="WOf8Nnxk2o44vjPwtIvC-298">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="WOf8Nnxk2o44vjPwtIvC-525" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fillColor=#ffffff;strokeColor=none;fontFamily=Arial;fontSize=12;fontColor=#287cb5;spacing=2;" value="S18  latch_ir" vertex="1">
+          <mxGeometry height="22" width="155" x="1165" y="718" as="geometry" />
+        </mxCell>
+        <mxCell id="WOf8Nnxk2o44vjPwtIvC-526" parent="1" style="shape=rect;rounded=0;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=none;strokeWidth=1.5;fontFamily=Arial;fontSize=1;fontColor=#172e43;align=center;verticalAlign=middle;spacing=5;" value="" vertex="1">
+          <mxGeometry height="2" width="2" x="1334" y="293" as="geometry" />
+        </mxCell>
+        <UserObject label="" tooltip="S19: Сохраняет очередное расширение; конкретная ячейка определяется режимом и состоянием декодирования.&#xa;&#xa;S20: Выбирает ячейку EXT. Формат поля задаётся декодированным режимом: s8/s16 расширяются со знаком, полный литерал сохраняется целиком. На чтении выдаёт выбранное числовое поле." line_ids="S19/S20" id="WOf8Nnxk2o44vjPwtIvC-527">
+          <mxCell edge="1" parent="1" source="WOf8Nnxk2o44vjPwtIvC-526" style="edgeStyle=none;noEdgeStyle=1;rounded=0;orthogonal=1;jettySize=auto;html=0;strokeColor=#287cb5;strokeWidth=1.25;endArrow=block;endFill=1;endSize=7;startArrow=none;exitX=0.5;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.8;entryDx=0;entryDy=0;jumpStyle=arc;jumpSize=6;dashed=1;dashPattern=6 4;" target="WOf8Nnxk2o44vjPwtIvC-292">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="WOf8Nnxk2o44vjPwtIvC-528" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fillColor=#ffffff;strokeColor=none;fontFamily=Arial;fontSize=12;fontColor=#287cb5;spacing=2;" value="S19/S20  latch_ext / ext_mode" vertex="1">
+          <mxGeometry height="22" width="220" x="1320" y="168" as="geometry" />
+        </mxCell>
+        <mxCell id="WOf8Nnxk2o44vjPwtIvC-529" parent="1" style="shape=rect;rounded=0;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=none;strokeWidth=1.5;fontFamily=Arial;fontSize=1;fontColor=#172e43;align=center;verticalAlign=middle;spacing=5;" value="" vertex="1">
+          <mxGeometry height="2" width="2" x="1254" y="901" as="geometry" />
+        </mxCell>
+        <UserObject label="" tooltip="S21: Определяет правила формирования NZVC. Запись разрешает S22.&#xa;&#xa;S22: Разрешает изменение флагов. Служебное вычисление адреса не должно стирать результат сравнения." line_ids="S21/S22" id="WOf8Nnxk2o44vjPwtIvC-530">
+          <mxCell edge="1" parent="1" source="WOf8Nnxk2o44vjPwtIvC-529" style="edgeStyle=none;noEdgeStyle=1;rounded=0;orthogonal=1;jettySize=auto;html=0;strokeColor=#287cb5;strokeWidth=1.25;endArrow=block;endFill=1;endSize=7;startArrow=none;exitX=0.5;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;jumpStyle=arc;jumpSize=6;dashed=1;dashPattern=6 4;" target="WOf8Nnxk2o44vjPwtIvC-296">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="WOf8Nnxk2o44vjPwtIvC-531" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fillColor=#ffffff;strokeColor=none;fontFamily=Arial;fontSize=12;fontColor=#287cb5;spacing=2;" value="S21/S22  flags_mode / latch" vertex="1">
+          <mxGeometry height="22" width="240" x="1190" y="874" as="geometry" />
+        </mxCell>
+        <mxCell id="WOf8Nnxk2o44vjPwtIvC-532" parent="1" style="shape=rect;rounded=0;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=none;strokeWidth=1.5;fontFamily=Arial;fontSize=1;fontColor=#172e43;align=center;verticalAlign=middle;spacing=5;" value="" vertex="1">
+          <mxGeometry height="2" width="2" x="739" y="1441.5" as="geometry" />
+        </mxCell>
+        <UserObject label="" tooltip="S23: Запрашивает одно чтение выбранного адреса. Пара mem_rd/mem_wr поступает по M15.&#xa;&#xa;S24: Запрашивает одну запись. Вместе с mem_rd=1 запрещено.&#xa;&#xa;M15: Указывает направление запроса. Одновременно оба бита запрещены." line_ids="S23/S24/M15" id="WOf8Nnxk2o44vjPwtIvC-533">
+          <mxCell edge="1" parent="1" source="WOf8Nnxk2o44vjPwtIvC-532" style="edgeStyle=none;noEdgeStyle=1;rounded=0;orthogonal=1;jettySize=auto;html=0;strokeColor=#287cb5;strokeWidth=1.25;endArrow=block;endFill=1;endSize=7;startArrow=none;exitX=0.5;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.75;entryDx=0;entryDy=0;jumpStyle=arc;jumpSize=6;dashed=1;dashPattern=6 4;" target="WOf8Nnxk2o44vjPwtIvC-302">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="WOf8Nnxk2o44vjPwtIvC-534" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fillColor=#ffffff;strokeColor=none;fontFamily=Arial;fontSize=12;fontColor=#287cb5;spacing=2;" value="S23/S24/M15  mem_rd / mem_wr" vertex="1">
+          <mxGeometry height="22" width="240" x="515" y="1445" as="geometry" />
+        </mxCell>
+        <mxCell id="WOf8Nnxk2o44vjPwtIvC-535" parent="1" style="shape=rect;rounded=0;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=none;strokeWidth=1.5;fontFamily=Arial;fontSize=1;fontColor=#172e43;align=center;verticalAlign=middle;spacing=5;" value="" vertex="1">
+          <mxGeometry height="2" width="2" x="999" y="1139" as="geometry" />
+        </mxCell>
+        <UserObject label="" tooltip="S25: Задаёт ширину доступа, независимо от ширины 32-битной шины.&#xa;&#xa;M16: Задаёт число байтов: 00=1, 01=2, 10=4; 11 запрещено. Память адресуется байтами." line_ids="S25/M16" id="WOf8Nnxk2o44vjPwtIvC-536">
+          <mxCell edge="1" parent="1" source="WOf8Nnxk2o44vjPwtIvC-535" style="edgeStyle=none;noEdgeStyle=1;rounded=0;orthogonal=1;jettySize=auto;html=0;strokeColor=#287cb5;strokeWidth=1.25;endArrow=block;endFill=1;endSize=7;startArrow=none;exitX=0.5;exitY=0.5;exitDx=0;exitDy=0;entryX=0.1;entryY=0;entryDx=0;entryDy=0;jumpStyle=arc;jumpSize=6;dashed=1;dashPattern=6 4;" target="WOf8Nnxk2o44vjPwtIvC-301">
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points">
+                <mxPoint x="1084" y="1140" />
+              </Array>
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <mxCell id="WOf8Nnxk2o44vjPwtIvC-537" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fillColor=#ffffff;strokeColor=none;fontFamily=Arial;fontSize=12;fontColor=#287cb5;spacing=2;" value="S25/M16  mem_size[1:0]" vertex="1">
+          <mxGeometry height="22" width="220" x="865" y="1110" as="geometry" />
+        </mxCell>
+        <mxCell id="WOf8Nnxk2o44vjPwtIvC-538" parent="1" style="shape=rect;rounded=0;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=none;strokeWidth=1.5;fontFamily=Arial;fontSize=1;fontColor=#172e43;align=center;verticalAlign=middle;spacing=5;" value="" vertex="1">
+          <mxGeometry height="2" width="2" x="1594" y="1289" as="geometry" />
+        </mxCell>
+        <UserObject label="" tooltip="M17: Сообщает ширину доступа портам. В этой учебной модели байтовое чтение берёт младшие 8 бит входного слова и потребляет одно входное значение." line_ids="M17" id="WOf8Nnxk2o44vjPwtIvC-539">
+          <mxCell edge="1" parent="1" source="WOf8Nnxk2o44vjPwtIvC-538" style="edgeStyle=none;noEdgeStyle=1;rounded=0;orthogonal=1;jettySize=auto;html=0;strokeColor=#287cb5;strokeWidth=1.25;endArrow=block;endFill=1;endSize=7;startArrow=none;exitX=0.5;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.8;entryDx=0;entryDy=0;jumpStyle=arc;jumpSize=6;dashed=1;dashPattern=6 4;" target="WOf8Nnxk2o44vjPwtIvC-304">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="WOf8Nnxk2o44vjPwtIvC-540" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fillColor=#ffffff;strokeColor=none;fontFamily=Arial;fontSize=12;fontColor=#287cb5;spacing=2;" value="M17  size I/O = S25" vertex="1">
+          <mxGeometry height="22" width="158" x="1460" y="1307" as="geometry" />
+        </mxCell>
+        <mxCell id="WOf8Nnxk2o44vjPwtIvC-541" parent="1" style="shape=rect;rounded=0;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=none;strokeWidth=1.5;fontFamily=Arial;fontSize=1;fontColor=#172e43;align=center;verticalAlign=middle;spacing=5;" value="" vertex="1">
+          <mxGeometry height="2" width="2" x="2044" y="639" as="geometry" />
+        </mxCell>
+        <UserObject label="" tooltip="S26: Выбирает обычный микропереход или запуск микропрограммы команды." line_ids="S26" id="WOf8Nnxk2o44vjPwtIvC-542">
+          <mxCell edge="1" parent="1" source="WOf8Nnxk2o44vjPwtIvC-541" style="edgeStyle=none;noEdgeStyle=1;rounded=0;orthogonal=1;jettySize=auto;html=0;strokeColor=#287cb5;strokeWidth=1.25;endArrow=block;endFill=1;endSize=7;startArrow=none;exitX=0.5;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;jumpStyle=arc;jumpSize=6;dashed=1;dashPattern=6 4;" target="WOf8Nnxk2o44vjPwtIvC-451">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="WOf8Nnxk2o44vjPwtIvC-543" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fillColor=#ffffff;strokeColor=none;fontFamily=Arial;fontSize=12;fontColor=#287cb5;spacing=2;" value="S26  sel_mpc" vertex="1">
+          <mxGeometry height="22" width="170" x="1968" y="630" as="geometry" />
+        </mxCell>
+        <mxCell id="WOf8Nnxk2o44vjPwtIvC-544" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fillColor=#ffffff;strokeColor=none;fontFamily=Arial;fontSize=12;fontColor=#287cb5;spacing=2;" value="S05 / S06 / S07&#xa;rf_a_sel / rf_b_sel / rf_d_sel" vertex="1">
+          <mxGeometry height="58" width="207" x="1713" y="945" as="geometry" />
+        </mxCell>
+        <mxCell id="WOf8Nnxk2o44vjPwtIvC-545" parent="1" style="shape=rect;rounded=0;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#3e5364;strokeWidth=1.5;fontFamily=Arial;fontSize=16;fontColor=#172e43;align=center;verticalAlign=middle;spacing=5;" value="Все регистры и синхронные записи" vertex="1">
+          <mxGeometry height="60" width="420" x="1710" y="1420" as="geometry" />
+        </mxCell>
+        <mxCell id="WOf8Nnxk2o44vjPwtIvC-546" parent="1" style="shape=rect;rounded=0;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#3e5364;strokeWidth=1.5;fontFamily=Arial;fontSize=16;fontColor=#172e43;align=center;verticalAlign=middle;spacing=5;" value="clk" vertex="1">
+          <mxGeometry height="40" width="90" x="1720" y="1330" as="geometry" />
+        </mxCell>
+        <mxCell id="WOf8Nnxk2o44vjPwtIvC-547" parent="1" style="shape=rect;rounded=0;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#3e5364;strokeWidth=1.5;fontFamily=Arial;fontSize=16;fontColor=#172e43;align=center;verticalAlign=middle;spacing=5;" value="reset" vertex="1">
+          <mxGeometry height="40" width="90" x="1870" y="1330" as="geometry" />
+        </mxCell>
+        <mxCell id="WOf8Nnxk2o44vjPwtIvC-548" parent="1" style="shape=rect;rounded=0;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#3e5364;strokeWidth=1.5;fontFamily=Arial;fontSize=16;fontColor=#172e43;align=center;verticalAlign=middle;spacing=5;" value="µI.halt" vertex="1">
+          <mxGeometry height="40" width="110" x="2020" y="1330" as="geometry" />
+        </mxCell>
+        <UserObject label="" tooltip="S28: Общий тактовый сигнал. Между фронтами комбинационная логика вычисляет, на фронте разрешённые регистры одновременно принимают входы." line_ids="S28" id="WOf8Nnxk2o44vjPwtIvC-549">
+          <mxCell edge="1" parent="1" source="WOf8Nnxk2o44vjPwtIvC-546" style="edgeStyle=none;noEdgeStyle=1;rounded=0;orthogonal=1;jettySize=auto;html=0;strokeColor=#287cb5;strokeWidth=1.25;endArrow=block;endFill=1;endSize=7;startArrow=none;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.15;entryY=0;entryDx=0;entryDy=0;jumpStyle=arc;jumpSize=6;dashed=1;dashPattern=6 4;" target="WOf8Nnxk2o44vjPwtIvC-545">
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points">
+                <mxPoint x="1765" y="1390" />
+                <mxPoint x="1773" y="1390" />
+              </Array>
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <mxCell id="WOf8Nnxk2o44vjPwtIvC-550" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fillColor=#ffffff;strokeColor=none;fontFamily=Arial;fontSize=12.5;fontColor=#287cb5;spacing=2;" value="S28" vertex="1">
+          <mxGeometry height="22" width="44" x="1700" y="1384" as="geometry" />
+        </mxCell>
+        <UserObject label="" tooltip="S29: Синхронно задаёт начальное состояние: µPC=FETCH0, PC=начало программы (в примере 0x88), RF/TMP/MAR/MDR/IR/EXT=0, FLAGS=0100 (NZVC), OUT=0. Имеет приоритет над halt." line_ids="S29" id="WOf8Nnxk2o44vjPwtIvC-551">
+          <mxCell edge="1" parent="1" source="WOf8Nnxk2o44vjPwtIvC-547" style="edgeStyle=none;noEdgeStyle=1;rounded=0;orthogonal=1;jettySize=auto;html=0;strokeColor=#287cb5;strokeWidth=1.25;endArrow=block;endFill=1;endSize=7;startArrow=none;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;jumpStyle=arc;jumpSize=6;dashed=1;dashPattern=6 4;" target="WOf8Nnxk2o44vjPwtIvC-545">
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points">
+                <mxPoint x="1915" y="1400" />
+                <mxPoint x="1920" y="1400" />
+              </Array>
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <mxCell id="WOf8Nnxk2o44vjPwtIvC-552" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fillColor=#ffffff;strokeColor=none;fontFamily=Arial;fontSize=12.5;fontColor=#287cb5;spacing=2;" value="S29" vertex="1">
+          <mxGeometry height="22" width="44" x="1840" y="1384" as="geometry" />
+        </mxCell>
+        <UserObject label="" tooltip="S27: При 1 замораживает µPC и запрещает все записи и запросы памяти. Сам clk не обрывается логическим вентилем. Снять состояние можно reset." line_ids="S27" id="WOf8Nnxk2o44vjPwtIvC-553">
+          <mxCell edge="1" parent="1" source="WOf8Nnxk2o44vjPwtIvC-548" style="edgeStyle=none;noEdgeStyle=1;rounded=0;orthogonal=1;jettySize=auto;html=0;strokeColor=#287cb5;strokeWidth=1.25;endArrow=block;endFill=1;endSize=7;startArrow=none;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.85;entryY=0;entryDx=0;entryDy=0;jumpStyle=arc;jumpSize=6;dashed=1;dashPattern=6 4;" target="WOf8Nnxk2o44vjPwtIvC-545">
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points">
+                <mxPoint x="2075" y="1400" />
+                <mxPoint x="2067" y="1400" />
+              </Array>
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <mxCell id="WOf8Nnxk2o44vjPwtIvC-554" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fillColor=#ffffff;strokeColor=none;fontFamily=Arial;fontSize=12.5;fontColor=#287cb5;spacing=2;" value="S27" vertex="1">
+          <mxGeometry height="22" width="44" x="2060" y="1384" as="geometry" />
+        </mxCell>
+        <mxCell id="WOf8Nnxk2o44vjPwtIvC-555" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fillColor=none;strokeColor=none;fontFamily=Arial;fontSize=12;fontColor=#172e43;spacing=2;" value="reset имеет приоритет. halt запрещает записи и запросы; clk не обрывается." vertex="1">
+          <mxGeometry height="45" width="490" x="1695" y="1485" as="geometry" />
+        </mxCell>
+        <mxCell id="WOf8Nnxk2o44vjPwtIvC-556" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fillColor=none;strokeColor=none;fontFamily=Arial;fontSize=14;fontColor=#172e43;spacing=2;" value="СПЛОШНАЯ — данные; КОРИЧНЕВАЯ — адрес; ПУНКТИР — управление.&#xa;Точка — соединение. Пересечение без точки — разные сети." vertex="1">
+          <mxGeometry height="38" width="930" x="45" y="1485" as="geometry" />
+        </mxCell>
+        <mxCell id="WOf8Nnxk2o44vjPwtIvC-557" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fillColor=none;strokeColor=none;fontFamily=Arial;fontSize=12;fontColor=#172e43;spacing=2;" value="Синие S-метки — сети от µI.control. RF справа — увеличение того же RF. IR/EXT — учебный формат; полный микрокод отдельно." vertex="1">
+          <mxGeometry height="36" width="1280" x="45" y="1538" as="geometry" />
+        </mxCell>
+        <mxCell id="WOf8Nnxk2o44vjPwtIvC-558" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fillColor=none;strokeColor=none;fontFamily=Arial;fontSize=12;fontColor=#172e43;spacing=2;" value="µI: control 46 + cond 4 + next0 10 + next1 10 = 70 бит&#xa;58 бит резерва; µI — выход ROM, не отдельный регистр." vertex="1">
+          <mxGeometry height="40" width="490" x="1700" y="1275" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
