@@ -1,0 +1,19 @@
+name: "assert reverse_words_cstr('one  two   three\n') == ('three two one', '')"
+limit: 2000
+memory_size: 0x1000
+memory_mapped_io:
+  0x80: [111, 110, 101, 32, 32, 116, 119, 111, 32, 32, 32, 116, 104, 114, 101, 101, 10]
+  0x84: []
+reports:
+  - name: Check results
+    slice: last
+    view: |
+      numio[0x80]: {io:0x80:dec}
+      numio[0x84]: {io:0x84:dec}
+      symio[0x80]: {io:0x80:sym}
+      symio[0x84]: {io:0x84:sym}
+    assert: |
+      numio[0x80]: [] >>> []
+      numio[0x84]: [] >>> [116,104,114,101,101,32,116,119,111,32,111,110,101]
+      symio[0x80]: "" >>> ""
+      symio[0x84]: "" >>> "three two one"
